@@ -9,7 +9,7 @@ The first release with the new guns. It replaces 0.99.3.
 - **All ten weapons are new,** and each comes in pieces: barrel, front, stock and sight. Hold a gun up to your face to change them.
 - **Attachments:** three sights, two suppressors, a laser box, a foregrip, a lantern, bone dice.
 - **Two guns at once:** one in each hand, any of them.
-- **Two sizes:** 1K and 4K pictures. Both are made small: the pictures and the shapes were cut down after the guns were finished.
+- **Two sizes:** 1K and 4K pictures.
 - **The weapon wheel, RSQ Melee and RSQ ShieldSaw are inside,** beside RSQ Avatar. Do not load them a second time.
 
 ## The test builds before it (2026-12-23)

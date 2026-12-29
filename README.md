@@ -6,7 +6,7 @@
 
 <p align="center">All ten weapons of Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><b>Download 0.99.4:</b> <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K_small.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K_small.pk3"><b>4K</b></a>. The same guns, with small or large pictures. Take one of them.</p>
+<p align="center"><b>Download 0.99.4:</b> <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3"><b>4K</b></a>. The same guns, with 1K or 4K pictures. Take one of them.</p>
 
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#attach"><b>Attachments</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
@@ -152,8 +152,8 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>All ten weapons, small pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K_small.pk3">Version 0.99.4, 1K</a></td></tr>
-<tr><td><b>All ten weapons, large pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K_small.pk3">Version 0.99.4, 4K</a></td></tr>
+<tr><td><b>All ten weapons, 1K pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3">Version 0.99.4, 1K</a></td></tr>
+<tr><td><b>All ten weapons, 4K pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3">Version 0.99.4, 4K</a></td></tr>
 </table>
 
 <details>
