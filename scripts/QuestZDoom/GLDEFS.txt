@@ -1,0 +1,1032 @@
+// Written by forge2/gun.py: do not edit.
+material texture "models/vdvr/fist.png"
+{
+	normal "models/vdvr/fist_n.png"
+	specular "models/vdvr/fist_s.png"
+	texture f2rough "models/vdvr/fist_r.png"
+	texture f2metal "models/vdvr/fist_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/saw.png"
+{
+	normal "models/vdvr/saw_n.png"
+	specular "models/vdvr/saw_s.png"
+	texture f2rough "models/vdvr/saw_r.png"
+	texture f2metal "models/vdvr/saw_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/pistol.png"
+{
+	normal "models/vdvr/pistol_n.png"
+	specular "models/vdvr/pistol_s.png"
+	texture f2rough "models/vdvr/pistol_r.png"
+	texture f2metal "models/vdvr/pistol_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/shotgun.png"
+{
+	normal "models/vdvr/shotgun_n.png"
+	specular "models/vdvr/shotgun_s.png"
+	texture f2rough "models/vdvr/shotgun_r.png"
+	texture f2metal "models/vdvr/shotgun_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/super.png"
+{
+	normal "models/vdvr/super_n.png"
+	specular "models/vdvr/super_s.png"
+	texture f2rough "models/vdvr/super_r.png"
+	texture f2metal "models/vdvr/super_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/chaingun.png"
+{
+	normal "models/vdvr/chaingun_n.png"
+	specular "models/vdvr/chaingun_s.png"
+	texture f2rough "models/vdvr/chaingun_r.png"
+	texture f2metal "models/vdvr/chaingun_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/rocket.png"
+{
+	normal "models/vdvr/rocket_n.png"
+	specular "models/vdvr/rocket_s.png"
+	texture f2rough "models/vdvr/rocket_r.png"
+	texture f2metal "models/vdvr/rocket_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/plasma.png"
+{
+	normal "models/vdvr/plasma_n.png"
+	specular "models/vdvr/plasma_s.png"
+	texture f2rough "models/vdvr/plasma_r.png"
+	texture f2metal "models/vdvr/plasma_m.png"
+	brightmap "models/vdvr/plasma_g.png"
+	shader "shaders/f2/shine_flow.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/bfg.png"
+{
+	normal "models/vdvr/bfg_n.png"
+	specular "models/vdvr/bfg_s.png"
+	texture f2rough "models/vdvr/bfg_r.png"
+	texture f2metal "models/vdvr/bfg_m.png"
+	brightmap "models/vdvr/bfg_g.png"
+	shader "shaders/f2/shine_pulse.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/uacpistol.png"
+{
+	normal "models/vdvr/uacpistol_n.png"
+	specular "models/vdvr/uacpistol_s.png"
+	texture f2rough "models/vdvr/uacpistol_r.png"
+	texture f2metal "models/vdvr/uacpistol_m.png"
+	brightmap "models/vdvr/uacpistol_g.png"
+	shader "shaders/f2/shine_crawl.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_shotgunstockfit.png"
+{
+	normal "models/vdvr/part_shotgunstockfit_n.png"
+	specular "models/vdvr/part_shotgunstockfit_s.png"
+	texture f2rough "models/vdvr/part_shotgunstockfit_r.png"
+	texture f2metal "models/vdvr/part_shotgunstockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_shotgunbarrelfit.png"
+{
+	normal "models/vdvr/part_shotgunbarrelfit_n.png"
+	specular "models/vdvr/part_shotgunbarrelfit_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarrelfit_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarrelfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_superstockfit.png"
+{
+	normal "models/vdvr/part_superstockfit_n.png"
+	specular "models/vdvr/part_superstockfit_s.png"
+	texture f2rough "models/vdvr/part_superstockfit_r.png"
+	texture f2metal "models/vdvr/part_superstockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_chaingunstockfit.png"
+{
+	normal "models/vdvr/part_chaingunstockfit_n.png"
+	specular "models/vdvr/part_chaingunstockfit_s.png"
+	texture f2rough "models/vdvr/part_chaingunstockfit_r.png"
+	texture f2metal "models/vdvr/part_chaingunstockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_chaingunfrontfit.png"
+{
+	normal "models/vdvr/part_chaingunfrontfit_n.png"
+	specular "models/vdvr/part_chaingunfrontfit_s.png"
+	texture f2rough "models/vdvr/part_chaingunfrontfit_r.png"
+	texture f2metal "models/vdvr/part_chaingunfrontfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_rocketstockfit.png"
+{
+	normal "models/vdvr/part_rocketstockfit_n.png"
+	specular "models/vdvr/part_rocketstockfit_s.png"
+	texture f2rough "models/vdvr/part_rocketstockfit_r.png"
+	texture f2metal "models/vdvr/part_rocketstockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_rocketfrontfit.png"
+{
+	normal "models/vdvr/part_rocketfrontfit_n.png"
+	specular "models/vdvr/part_rocketfrontfit_s.png"
+	texture f2rough "models/vdvr/part_rocketfrontfit_r.png"
+	texture f2metal "models/vdvr/part_rocketfrontfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_rocketbarrelfit.png"
+{
+	normal "models/vdvr/part_rocketbarrelfit_n.png"
+	specular "models/vdvr/part_rocketbarrelfit_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrelfit_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrelfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_plasmastockfit.png"
+{
+	normal "models/vdvr/part_plasmastockfit_n.png"
+	specular "models/vdvr/part_plasmastockfit_s.png"
+	texture f2rough "models/vdvr/part_plasmastockfit_r.png"
+	texture f2metal "models/vdvr/part_plasmastockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_bfgstockfit.png"
+{
+	normal "models/vdvr/part_bfgstockfit_n.png"
+	specular "models/vdvr/part_bfgstockfit_s.png"
+	texture f2rough "models/vdvr/part_bfgstockfit_r.png"
+	texture f2metal "models/vdvr/part_bfgstockfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_bfgfrontfit.png"
+{
+	normal "models/vdvr/part_bfgfrontfit_n.png"
+	specular "models/vdvr/part_bfgfrontfit_s.png"
+	texture f2rough "models/vdvr/part_bfgfrontfit_r.png"
+	texture f2metal "models/vdvr/part_bfgfrontfit_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_fistfront.png"
+{
+	normal "models/vdvr/part_fistfront_n.png"
+	specular "models/vdvr/part_fistfront_s.png"
+	texture f2rough "models/vdvr/part_fistfront_r.png"
+	texture f2metal "models/vdvr/part_fistfront_m.png"
+	brightmap "models/vdvr/part_fistfront_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_fistfrontsledge.png"
+{
+	normal "models/vdvr/part_fistfrontsledge_n.png"
+	specular "models/vdvr/part_fistfrontsledge_s.png"
+	texture f2rough "models/vdvr/part_fistfrontsledge_r.png"
+	texture f2metal "models/vdvr/part_fistfrontsledge_m.png"
+	brightmap "models/vdvr/part_fistfrontsledge_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_fistfrontvolts.png"
+{
+	normal "models/vdvr/part_fistfrontvolts_n.png"
+	specular "models/vdvr/part_fistfrontvolts_s.png"
+	texture f2rough "models/vdvr/part_fistfrontvolts_r.png"
+	texture f2metal "models/vdvr/part_fistfrontvolts_m.png"
+	brightmap "models/vdvr/part_fistfrontvolts_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_sawbarrel.png"
+{
+	normal "models/vdvr/part_sawbarrel_n.png"
+	specular "models/vdvr/part_sawbarrel_s.png"
+	texture f2rough "models/vdvr/part_sawbarrel_r.png"
+	texture f2metal "models/vdvr/part_sawbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_sawbarrelhell.png"
+{
+	normal "models/vdvr/part_sawbarrelhell_n.png"
+	specular "models/vdvr/part_sawbarrelhell_s.png"
+	texture f2rough "models/vdvr/part_sawbarrelhell_r.png"
+	texture f2metal "models/vdvr/part_sawbarrelhell_m.png"
+	brightmap "models/vdvr/part_sawbarrelhell_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_sawfront.png"
+{
+	normal "models/vdvr/part_sawfront_n.png"
+	specular "models/vdvr/part_sawfront_s.png"
+	texture f2rough "models/vdvr/part_sawfront_r.png"
+	texture f2metal "models/vdvr/part_sawfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_sawfronthorns.png"
+{
+	normal "models/vdvr/part_sawfronthorns_n.png"
+	specular "models/vdvr/part_sawfronthorns_s.png"
+	texture f2rough "models/vdvr/part_sawfronthorns_r.png"
+	texture f2metal "models/vdvr/part_sawfronthorns_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_sawstock.png"
+{
+	normal "models/vdvr/part_sawstock_n.png"
+	specular "models/vdvr/part_sawstock_s.png"
+	texture f2rough "models/vdvr/part_sawstock_r.png"
+	texture f2metal "models/vdvr/part_sawstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+
+
+material texture "models/vdvr/part_pistolbarrel.png"
+{
+	normal "models/vdvr/part_pistolbarrel_n.png"
+	specular "models/vdvr/part_pistolbarrel_s.png"
+	texture f2rough "models/vdvr/part_pistolbarrel_r.png"
+	texture f2metal "models/vdvr/part_pistolbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_pistolbarrelcomp.png"
+{
+	normal "models/vdvr/part_pistolbarrelcomp_n.png"
+	specular "models/vdvr/part_pistolbarrelcomp_s.png"
+	texture f2rough "models/vdvr/part_pistolbarrelcomp_r.png"
+	texture f2metal "models/vdvr/part_pistolbarrelcomp_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_pistolfront.png"
+{
+	normal "models/vdvr/part_pistolfront_n.png"
+	specular "models/vdvr/part_pistolfront_s.png"
+	texture f2rough "models/vdvr/part_pistolfront_r.png"
+	texture f2metal "models/vdvr/part_pistolfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_pistolstock.png"
+{
+	normal "models/vdvr/part_pistolstock_n.png"
+	specular "models/vdvr/part_pistolstock_s.png"
+	texture f2rough "models/vdvr/part_pistolstock_r.png"
+	texture f2metal "models/vdvr/part_pistolstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_pistolsight.png"
+{
+	normal "models/vdvr/part_pistolsight_n.png"
+	specular "models/vdvr/part_pistolsight_s.png"
+	texture f2rough "models/vdvr/part_pistolsight_r.png"
+	texture f2metal "models/vdvr/part_pistolsight_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_pistolmaglong.png"
+{
+	normal "models/vdvr/part_pistolmaglong_n.png"
+	specular "models/vdvr/part_pistolmaglong_s.png"
+	texture f2rough "models/vdvr/part_pistolmaglong_r.png"
+	texture f2metal "models/vdvr/part_pistolmaglong_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_uacpistolbarrel.png"
+{
+	normal "models/vdvr/part_uacpistolbarrel_n.png"
+	specular "models/vdvr/part_uacpistolbarrel_s.png"
+	texture f2rough "models/vdvr/part_uacpistolbarrel_r.png"
+	texture f2metal "models/vdvr/part_uacpistolbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_uacpistolbarrelhorns.png"
+{
+	normal "models/vdvr/part_uacpistolbarrelhorns_n.png"
+	specular "models/vdvr/part_uacpistolbarrelhorns_s.png"
+	texture f2rough "models/vdvr/part_uacpistolbarrelhorns_r.png"
+	texture f2metal "models/vdvr/part_uacpistolbarrelhorns_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_uacpistolfront.png"
+{
+	normal "models/vdvr/part_uacpistolfront_n.png"
+	specular "models/vdvr/part_uacpistolfront_s.png"
+	texture f2rough "models/vdvr/part_uacpistolfront_r.png"
+	texture f2metal "models/vdvr/part_uacpistolfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_uacpistolstock.png"
+{
+	normal "models/vdvr/part_uacpistolstock_n.png"
+	specular "models/vdvr/part_uacpistolstock_s.png"
+	texture f2rough "models/vdvr/part_uacpistolstock_r.png"
+	texture f2metal "models/vdvr/part_uacpistolstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_uacpistolsight.png"
+{
+	normal "models/vdvr/part_uacpistolsight_n.png"
+	specular "models/vdvr/part_uacpistolsight_s.png"
+	texture f2rough "models/vdvr/part_uacpistolsight_r.png"
+	texture f2metal "models/vdvr/part_uacpistolsight_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_uacpistolsighthorns.png"
+{
+	normal "models/vdvr/part_uacpistolsighthorns_n.png"
+	specular "models/vdvr/part_uacpistolsighthorns_s.png"
+	texture f2rough "models/vdvr/part_uacpistolsighthorns_r.png"
+	texture f2metal "models/vdvr/part_uacpistolsighthorns_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_shotgunbarrel.png"
+{
+	normal "models/vdvr/part_shotgunbarrel_n.png"
+	specular "models/vdvr/part_shotgunbarrel_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarrel_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_shotgunbarreltrench.png"
+{
+	normal "models/vdvr/part_shotgunbarreltrench_n.png"
+	specular "models/vdvr/part_shotgunbarreltrench_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarreltrench_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarreltrench_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_shotgunfront.png"
+{
+	normal "models/vdvr/part_shotgunfront_n.png"
+	specular "models/vdvr/part_shotgunfront_s.png"
+	texture f2rough "models/vdvr/part_shotgunfront_r.png"
+	texture f2metal "models/vdvr/part_shotgunfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_shotgunstock.png"
+{
+	normal "models/vdvr/part_shotgunstock_n.png"
+	specular "models/vdvr/part_shotgunstock_s.png"
+	texture f2rough "models/vdvr/part_shotgunstock_r.png"
+	texture f2metal "models/vdvr/part_shotgunstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_shotgunstocksawn.png"
+{
+	normal "models/vdvr/part_shotgunstocksawn_n.png"
+	specular "models/vdvr/part_shotgunstocksawn_s.png"
+	texture f2rough "models/vdvr/part_shotgunstocksawn_r.png"
+	texture f2metal "models/vdvr/part_shotgunstocksawn_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_superbarrel.png"
+{
+	normal "models/vdvr/part_superbarrel_n.png"
+	specular "models/vdvr/part_superbarrel_s.png"
+	texture f2rough "models/vdvr/part_superbarrel_r.png"
+	texture f2metal "models/vdvr/part_superbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_superbarrelshort.png"
+{
+	normal "models/vdvr/part_superbarrelshort_n.png"
+	specular "models/vdvr/part_superbarrelshort_s.png"
+	texture f2rough "models/vdvr/part_superbarrelshort_r.png"
+	texture f2metal "models/vdvr/part_superbarrelshort_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_superfront.png"
+{
+	normal "models/vdvr/part_superfront_n.png"
+	specular "models/vdvr/part_superfront_s.png"
+	texture f2rough "models/vdvr/part_superfront_r.png"
+	texture f2metal "models/vdvr/part_superfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_superstock.png"
+{
+	normal "models/vdvr/part_superstock_n.png"
+	specular "models/vdvr/part_superstock_s.png"
+	texture f2rough "models/vdvr/part_superstock_r.png"
+	texture f2metal "models/vdvr/part_superstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_superstockround.png"
+{
+	normal "models/vdvr/part_superstockround_n.png"
+	specular "models/vdvr/part_superstockround_s.png"
+	texture f2rough "models/vdvr/part_superstockround_r.png"
+	texture f2metal "models/vdvr/part_superstockround_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_chaingunbarrel.png"
+{
+	normal "models/vdvr/part_chaingunbarrel_n.png"
+	specular "models/vdvr/part_chaingunbarrel_s.png"
+	texture f2rough "models/vdvr/part_chaingunbarrel_r.png"
+	texture f2metal "models/vdvr/part_chaingunbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_chaingunbarrelthree.png"
+{
+	normal "models/vdvr/part_chaingunbarrelthree_n.png"
+	specular "models/vdvr/part_chaingunbarrelthree_s.png"
+	texture f2rough "models/vdvr/part_chaingunbarrelthree_r.png"
+	texture f2metal "models/vdvr/part_chaingunbarrelthree_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_chaingunfront.png"
+{
+	normal "models/vdvr/part_chaingunfront_n.png"
+	specular "models/vdvr/part_chaingunfront_s.png"
+	texture f2rough "models/vdvr/part_chaingunfront_r.png"
+	texture f2metal "models/vdvr/part_chaingunfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_chaingunstock.png"
+{
+	normal "models/vdvr/part_chaingunstock_n.png"
+	specular "models/vdvr/part_chaingunstock_s.png"
+	texture f2rough "models/vdvr/part_chaingunstock_r.png"
+	texture f2metal "models/vdvr/part_chaingunstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_chaingunmagcrate.png"
+{
+	normal "models/vdvr/part_chaingunmagcrate_n.png"
+	specular "models/vdvr/part_chaingunmagcrate_s.png"
+	texture f2rough "models/vdvr/part_chaingunmagcrate_r.png"
+	texture f2metal "models/vdvr/part_chaingunmagcrate_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_rocketbarrel.png"
+{
+	normal "models/vdvr/part_rocketbarrel_n.png"
+	specular "models/vdvr/part_rocketbarrel_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrel_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_rocketbarrelmaw.png"
+{
+	normal "models/vdvr/part_rocketbarrelmaw_n.png"
+	specular "models/vdvr/part_rocketbarrelmaw_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrelmaw_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrelmaw_m.png"
+	brightmap "models/vdvr/part_rocketbarrelmaw_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_rocketfront.png"
+{
+	normal "models/vdvr/part_rocketfront_n.png"
+	specular "models/vdvr/part_rocketfront_s.png"
+	texture f2rough "models/vdvr/part_rocketfront_r.png"
+	texture f2metal "models/vdvr/part_rocketfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_rocketstock.png"
+{
+	normal "models/vdvr/part_rocketstock_n.png"
+	specular "models/vdvr/part_rocketstock_s.png"
+	texture f2rough "models/vdvr/part_rocketstock_r.png"
+	texture f2metal "models/vdvr/part_rocketstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_rocketstockquiver.png"
+{
+	normal "models/vdvr/part_rocketstockquiver_n.png"
+	specular "models/vdvr/part_rocketstockquiver_s.png"
+	texture f2rough "models/vdvr/part_rocketstockquiver_r.png"
+	texture f2metal "models/vdvr/part_rocketstockquiver_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_plasmabarrel.png"
+{
+	normal "models/vdvr/part_plasmabarrel_n.png"
+	specular "models/vdvr/part_plasmabarrel_s.png"
+	texture f2rough "models/vdvr/part_plasmabarrel_r.png"
+	texture f2metal "models/vdvr/part_plasmabarrel_m.png"
+	brightmap "models/vdvr/part_plasmabarrel_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_plasmabarreldish.png"
+{
+	normal "models/vdvr/part_plasmabarreldish_n.png"
+	specular "models/vdvr/part_plasmabarreldish_s.png"
+	texture f2rough "models/vdvr/part_plasmabarreldish_r.png"
+	texture f2metal "models/vdvr/part_plasmabarreldish_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+material texture "models/vdvr/part_plasmafront.png"
+{
+	normal "models/vdvr/part_plasmafront_n.png"
+	specular "models/vdvr/part_plasmafront_s.png"
+	texture f2rough "models/vdvr/part_plasmafront_r.png"
+	texture f2metal "models/vdvr/part_plasmafront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_plasmastock.png"
+{
+	normal "models/vdvr/part_plasmastock_n.png"
+	specular "models/vdvr/part_plasmastock_s.png"
+	texture f2rough "models/vdvr/part_plasmastock_r.png"
+	texture f2metal "models/vdvr/part_plasmastock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_plasmamagpack.png"
+{
+	normal "models/vdvr/part_plasmamagpack_n.png"
+	specular "models/vdvr/part_plasmamagpack_s.png"
+	texture f2rough "models/vdvr/part_plasmamagpack_r.png"
+	texture f2metal "models/vdvr/part_plasmamagpack_m.png"
+	brightmap "models/vdvr/part_plasmamagpack_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_bfgbarrel.png"
+{
+	normal "models/vdvr/part_bfgbarrel_n.png"
+	specular "models/vdvr/part_bfgbarrel_s.png"
+	texture f2rough "models/vdvr/part_bfgbarrel_r.png"
+	texture f2metal "models/vdvr/part_bfgbarrel_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_bfgbarrelorgan.png"
+{
+	normal "models/vdvr/part_bfgbarrelorgan_n.png"
+	specular "models/vdvr/part_bfgbarrelorgan_s.png"
+	texture f2rough "models/vdvr/part_bfgbarrelorgan_r.png"
+	texture f2metal "models/vdvr/part_bfgbarrelorgan_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+material texture "models/vdvr/part_bfgfront.png"
+{
+	normal "models/vdvr/part_bfgfront_n.png"
+	specular "models/vdvr/part_bfgfront_s.png"
+	texture f2rough "models/vdvr/part_bfgfront_r.png"
+	texture f2metal "models/vdvr/part_bfgfront_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+material texture "models/vdvr/part_bfgstock.png"
+{
+	normal "models/vdvr/part_bfgstock_n.png"
+	specular "models/vdvr/part_bfgstock_s.png"
+	texture f2rough "models/vdvr/part_bfgstock_r.png"
+	texture f2metal "models/vdvr/part_bfgstock_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+material texture "models/vdvr/part_bfgstockflasks.png"
+{
+	normal "models/vdvr/part_bfgstockflasks_n.png"
+	specular "models/vdvr/part_bfgstockflasks_s.png"
+	texture f2rough "models/vdvr/part_bfgstockflasks_r.png"
+	texture f2metal "models/vdvr/part_bfgstockflasks_m.png"
+	brightmap "models/vdvr/part_bfgstockflasks_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_holo.png"
+{
+	normal "models/vdvr/part_holo_n.png"
+	specular "models/vdvr/part_holo_s.png"
+	texture f2rough "models/vdvr/part_holo_r.png"
+	texture f2metal "models/vdvr/part_holo_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_holo_lens.png"
+{
+	shader "shaders/vdvr_reflex.fp"
+	texture MARK "models/vdvr/part_holo_lens_mark.png"
+}
+
+material texture "models/vdvr/part_reddot.png"
+{
+	normal "models/vdvr/part_reddot_n.png"
+	specular "models/vdvr/part_reddot_s.png"
+	texture f2rough "models/vdvr/part_reddot_r.png"
+	texture f2metal "models/vdvr/part_reddot_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_reddot_lens.png"
+{
+	shader "shaders/vdvr_reflex.fp"
+	texture MARK "models/vdvr/part_reddot_lens_mark.png"
+}
+
+material texture "models/vdvr/part_pistoldot.png"
+{
+	normal "models/vdvr/part_pistoldot_n.png"
+	specular "models/vdvr/part_pistoldot_s.png"
+	texture f2rough "models/vdvr/part_pistoldot_r.png"
+	texture f2metal "models/vdvr/part_pistoldot_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_pistoldot_lens.png"
+{
+	shader "shaders/vdvr_reflex.fp"
+	texture MARK "models/vdvr/part_pistoldot_lens_mark.png"
+}
+
+material texture "models/vdvr/part_laserbox.png"
+{
+	normal "models/vdvr/part_laserbox_n.png"
+	specular "models/vdvr/part_laserbox_s.png"
+	texture f2rough "models/vdvr/part_laserbox_r.png"
+	texture f2metal "models/vdvr/part_laserbox_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_foregrip.png"
+{
+	normal "models/vdvr/part_foregrip_n.png"
+	specular "models/vdvr/part_foregrip_s.png"
+	texture f2rough "models/vdvr/part_foregrip_r.png"
+	texture f2metal "models/vdvr/part_foregrip_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_suppressor.png"
+{
+	normal "models/vdvr/part_suppressor_n.png"
+	specular "models/vdvr/part_suppressor_s.png"
+	texture f2rough "models/vdvr/part_suppressor_r.png"
+	texture f2metal "models/vdvr/part_suppressor_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+material texture "models/vdvr/part_pistolsuppressor.png"
+{
+	normal "models/vdvr/part_pistolsuppressor_n.png"
+	specular "models/vdvr/part_pistolsuppressor_s.png"
+	texture f2rough "models/vdvr/part_pistolsuppressor_r.png"
+	texture f2metal "models/vdvr/part_pistolsuppressor_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+
+material texture "models/vdvr/part_benchunderlantern.png"
+{
+	normal "models/vdvr/part_benchunderlantern_n.png"
+	specular "models/vdvr/part_benchunderlantern_s.png"
+	texture f2rough "models/vdvr/part_benchunderlantern_r.png"
+	texture f2metal "models/vdvr/part_benchunderlantern_m.png"
+	brightmap "models/vdvr/part_benchunderlantern_g.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}
+
+
+
+
+
+
+material texture "models/vdvr/part_benchcharmdice.png"
+{
+	normal "models/vdvr/part_benchcharmdice_n.png"
+	specular "models/vdvr/part_benchcharmdice_s.png"
+	texture f2rough "models/vdvr/part_benchcharmdice_r.png"
+	texture f2metal "models/vdvr/part_benchcharmdice_m.png"
+	shader "shaders/f2/shine.fp"
+	glossiness 28
+	specularlevel 1.0
+}

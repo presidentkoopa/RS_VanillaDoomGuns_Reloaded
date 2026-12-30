@@ -1,0 +1,896 @@
+// Written by forge2/freehand.py: do not edit. The free hand, a frame a pose: the gloves, then each marine's own.
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNA A 0 121
+	FrameIndex VDNA B 0 122
+	FrameIndex VDNA C 0 123
+	FrameIndex VDNA D 0 124
+	FrameIndex VDNA E 0 0
+	FrameIndex VDNA F 0 118
+	FrameIndex VDNA G 0 119
+	FrameIndex VDNA H 0 120
+	FrameIndex VDNA I 0 12
+	FrameIndex VDNA J 0 13
+	FrameIndex VDNA K 0 14
+	FrameIndex VDNA L 0 15
+	FrameIndex VDNA M 0 16
+	FrameIndex VDNA N 0 17
+	FrameIndex VDNA O 0 18
+	FrameIndex VDNA P 0 19
+	FrameIndex VDNA Q 0 27
+	FrameIndex VDNA R 0 28
+	FrameIndex VDNA S 0 29
+	FrameIndex VDNA T 0 30
+	FrameIndex VDNA U 0 31
+	FrameIndex VDNA V 0 32
+	FrameIndex VDNA W 0 33
+	FrameIndex VDNA X 0 34
+	FrameIndex VDNA Y 0 42
+	FrameIndex VDNA Z 0 43
+	FrameIndex VDNB A 0 44
+	FrameIndex VDNB B 0 45
+	FrameIndex VDNB C 0 46
+	FrameIndex VDNB D 0 47
+	FrameIndex VDNB E 0 48
+	FrameIndex VDNB F 0 49
+	FrameIndex VDNB G 0 57
+	FrameIndex VDNB H 0 58
+	FrameIndex VDNB I 0 59
+	FrameIndex VDNB J 0 60
+	FrameIndex VDNB K 0 61
+	FrameIndex VDNB L 0 62
+	FrameIndex VDNB M 0 63
+	FrameIndex VDNB N 0 64
+	FrameIndex VDNB O 0 72
+	FrameIndex VDNB P 0 73
+	FrameIndex VDNB Q 0 74
+	FrameIndex VDNB R 0 75
+	FrameIndex VDNB S 0 76
+	FrameIndex VDNB T 0 77
+	FrameIndex VDNB U 0 78
+	FrameIndex VDNB V 0 79
+	FrameIndex VDNB W 0 87
+	FrameIndex VDNB X 0 88
+	FrameIndex VDNB Y 0 89
+	FrameIndex VDNB Z 0 90
+	FrameIndex VDNC A 0 91
+	FrameIndex VDNC B 0 92
+	FrameIndex VDNC C 0 93
+	FrameIndex VDNC D 0 94
+	FrameIndex VDNC E 0 107
+	FrameIndex VDNC F 0 108
+	FrameIndex VDNC G 0 109
+	FrameIndex VDNC H 0 110
+	FrameIndex VDNC I 0 111
+	FrameIndex VDNC J 0 112
+	FrameIndex VDNC K 0 113
+	FrameIndex VDNC L 0 114
+	FrameIndex VDNC T 0 125
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "pistol_helds.iqm"
+	SurfaceSkin 1 0 "pistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC M 1 11
+	FrameIndex VDNC M 0 11
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "shotgun_helds.iqm"
+	SurfaceSkin 1 0 "shotgun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC N 1 26
+	FrameIndex VDNC N 0 26
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "super_helds.iqm"
+	SurfaceSkin 1 0 "super.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC O 1 41
+	FrameIndex VDNC O 0 41
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "chaingun_helds.iqm"
+	SurfaceSkin 1 0 "chaingun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC P 1 56
+	FrameIndex VDNC P 0 56
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "rocket_helds.iqm"
+	SurfaceSkin 1 0 "rocket.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC Q 1 71
+	FrameIndex VDNC Q 0 71
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "plasma_helds.iqm"
+	SurfaceSkin 1 0 "plasma.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC R 1 86
+	FrameIndex VDNC R 0 86
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "uacpistol_helds.iqm"
+	SurfaceSkin 1 0 "uacpistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDNC S 1 106
+	FrameIndex VDNC S 0 106
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPA A 0 121
+	FrameIndex VDPA B 0 122
+	FrameIndex VDPA C 0 123
+	FrameIndex VDPA D 0 124
+	FrameIndex VDPA E 0 0
+	FrameIndex VDPA F 0 118
+	FrameIndex VDPA G 0 119
+	FrameIndex VDPA H 0 120
+	FrameIndex VDPA I 0 12
+	FrameIndex VDPA J 0 13
+	FrameIndex VDPA K 0 14
+	FrameIndex VDPA L 0 15
+	FrameIndex VDPA M 0 16
+	FrameIndex VDPA N 0 17
+	FrameIndex VDPA O 0 18
+	FrameIndex VDPA P 0 19
+	FrameIndex VDPA Q 0 27
+	FrameIndex VDPA R 0 28
+	FrameIndex VDPA S 0 29
+	FrameIndex VDPA T 0 30
+	FrameIndex VDPA U 0 31
+	FrameIndex VDPA V 0 32
+	FrameIndex VDPA W 0 33
+	FrameIndex VDPA X 0 34
+	FrameIndex VDPA Y 0 42
+	FrameIndex VDPA Z 0 43
+	FrameIndex VDPB A 0 44
+	FrameIndex VDPB B 0 45
+	FrameIndex VDPB C 0 46
+	FrameIndex VDPB D 0 47
+	FrameIndex VDPB E 0 48
+	FrameIndex VDPB F 0 49
+	FrameIndex VDPB G 0 57
+	FrameIndex VDPB H 0 58
+	FrameIndex VDPB I 0 59
+	FrameIndex VDPB J 0 60
+	FrameIndex VDPB K 0 61
+	FrameIndex VDPB L 0 62
+	FrameIndex VDPB M 0 63
+	FrameIndex VDPB N 0 64
+	FrameIndex VDPB O 0 72
+	FrameIndex VDPB P 0 73
+	FrameIndex VDPB Q 0 74
+	FrameIndex VDPB R 0 75
+	FrameIndex VDPB S 0 76
+	FrameIndex VDPB T 0 77
+	FrameIndex VDPB U 0 78
+	FrameIndex VDPB V 0 79
+	FrameIndex VDPB W 0 87
+	FrameIndex VDPB X 0 88
+	FrameIndex VDPB Y 0 89
+	FrameIndex VDPB Z 0 90
+	FrameIndex VDPC A 0 91
+	FrameIndex VDPC B 0 92
+	FrameIndex VDPC C 0 93
+	FrameIndex VDPC D 0 94
+	FrameIndex VDPC E 0 107
+	FrameIndex VDPC F 0 108
+	FrameIndex VDPC G 0 109
+	FrameIndex VDPC H 0 110
+	FrameIndex VDPC I 0 111
+	FrameIndex VDPC J 0 112
+	FrameIndex VDPC K 0 113
+	FrameIndex VDPC L 0 114
+	FrameIndex VDPC T 0 125
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "pistol_helds.iqm"
+	SurfaceSkin 1 0 "pistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC M 1 11
+	FrameIndex VDPC M 0 11
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "shotgun_helds.iqm"
+	SurfaceSkin 1 0 "shotgun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC N 1 26
+	FrameIndex VDPC N 0 26
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "super_helds.iqm"
+	SurfaceSkin 1 0 "super.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC O 1 41
+	FrameIndex VDPC O 0 41
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "chaingun_helds.iqm"
+	SurfaceSkin 1 0 "chaingun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC P 1 56
+	FrameIndex VDPC P 0 56
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "rocket_helds.iqm"
+	SurfaceSkin 1 0 "rocket.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC Q 1 71
+	FrameIndex VDPC Q 0 71
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "plasma_helds.iqm"
+	SurfaceSkin 1 0 "plasma.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC R 1 86
+	FrameIndex VDPC R 0 86
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav.png"
+	Path "models/vdvr"
+	Model 1 "uacpistol_helds.iqm"
+	SurfaceSkin 1 0 "uacpistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDPC S 1 106
+	FrameIndex VDPC S 0 106
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQA A 0 121
+	FrameIndex VDQA B 0 122
+	FrameIndex VDQA C 0 123
+	FrameIndex VDQA D 0 124
+	FrameIndex VDQA E 0 0
+	FrameIndex VDQA F 0 118
+	FrameIndex VDQA G 0 119
+	FrameIndex VDQA H 0 120
+	FrameIndex VDQA I 0 12
+	FrameIndex VDQA J 0 13
+	FrameIndex VDQA K 0 14
+	FrameIndex VDQA L 0 15
+	FrameIndex VDQA M 0 16
+	FrameIndex VDQA N 0 17
+	FrameIndex VDQA O 0 18
+	FrameIndex VDQA P 0 19
+	FrameIndex VDQA Q 0 27
+	FrameIndex VDQA R 0 28
+	FrameIndex VDQA S 0 29
+	FrameIndex VDQA T 0 30
+	FrameIndex VDQA U 0 31
+	FrameIndex VDQA V 0 32
+	FrameIndex VDQA W 0 33
+	FrameIndex VDQA X 0 34
+	FrameIndex VDQA Y 0 42
+	FrameIndex VDQA Z 0 43
+	FrameIndex VDQB A 0 44
+	FrameIndex VDQB B 0 45
+	FrameIndex VDQB C 0 46
+	FrameIndex VDQB D 0 47
+	FrameIndex VDQB E 0 48
+	FrameIndex VDQB F 0 49
+	FrameIndex VDQB G 0 57
+	FrameIndex VDQB H 0 58
+	FrameIndex VDQB I 0 59
+	FrameIndex VDQB J 0 60
+	FrameIndex VDQB K 0 61
+	FrameIndex VDQB L 0 62
+	FrameIndex VDQB M 0 63
+	FrameIndex VDQB N 0 64
+	FrameIndex VDQB O 0 72
+	FrameIndex VDQB P 0 73
+	FrameIndex VDQB Q 0 74
+	FrameIndex VDQB R 0 75
+	FrameIndex VDQB S 0 76
+	FrameIndex VDQB T 0 77
+	FrameIndex VDQB U 0 78
+	FrameIndex VDQB V 0 79
+	FrameIndex VDQB W 0 87
+	FrameIndex VDQB X 0 88
+	FrameIndex VDQB Y 0 89
+	FrameIndex VDQB Z 0 90
+	FrameIndex VDQC A 0 91
+	FrameIndex VDQC B 0 92
+	FrameIndex VDQC C 0 93
+	FrameIndex VDQC D 0 94
+	FrameIndex VDQC E 0 107
+	FrameIndex VDQC F 0 108
+	FrameIndex VDQC G 0 109
+	FrameIndex VDQC H 0 110
+	FrameIndex VDQC I 0 111
+	FrameIndex VDQC J 0 112
+	FrameIndex VDQC K 0 113
+	FrameIndex VDQC L 0 114
+	FrameIndex VDQC T 0 125
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "pistol_helds.iqm"
+	SurfaceSkin 1 0 "pistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC M 1 11
+	FrameIndex VDQC M 0 11
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "shotgun_helds.iqm"
+	SurfaceSkin 1 0 "shotgun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC N 1 26
+	FrameIndex VDQC N 0 26
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "super_helds.iqm"
+	SurfaceSkin 1 0 "super.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC O 1 41
+	FrameIndex VDQC O 0 41
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "chaingun_helds.iqm"
+	SurfaceSkin 1 0 "chaingun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC P 1 56
+	FrameIndex VDQC P 0 56
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "rocket_helds.iqm"
+	SurfaceSkin 1 0 "rocket.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC Q 1 71
+	FrameIndex VDQC Q 0 71
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "plasma_helds.iqm"
+	SurfaceSkin 1 0 "plasma.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC R 1 86
+	FrameIndex VDQC R 0 86
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_blue.png"
+	Path "models/vdvr"
+	Model 1 "uacpistol_helds.iqm"
+	SurfaceSkin 1 0 "uacpistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDQC S 1 106
+	FrameIndex VDQC S 0 106
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRA A 0 121
+	FrameIndex VDRA B 0 122
+	FrameIndex VDRA C 0 123
+	FrameIndex VDRA D 0 124
+	FrameIndex VDRA E 0 0
+	FrameIndex VDRA F 0 118
+	FrameIndex VDRA G 0 119
+	FrameIndex VDRA H 0 120
+	FrameIndex VDRA I 0 12
+	FrameIndex VDRA J 0 13
+	FrameIndex VDRA K 0 14
+	FrameIndex VDRA L 0 15
+	FrameIndex VDRA M 0 16
+	FrameIndex VDRA N 0 17
+	FrameIndex VDRA O 0 18
+	FrameIndex VDRA P 0 19
+	FrameIndex VDRA Q 0 27
+	FrameIndex VDRA R 0 28
+	FrameIndex VDRA S 0 29
+	FrameIndex VDRA T 0 30
+	FrameIndex VDRA U 0 31
+	FrameIndex VDRA V 0 32
+	FrameIndex VDRA W 0 33
+	FrameIndex VDRA X 0 34
+	FrameIndex VDRA Y 0 42
+	FrameIndex VDRA Z 0 43
+	FrameIndex VDRB A 0 44
+	FrameIndex VDRB B 0 45
+	FrameIndex VDRB C 0 46
+	FrameIndex VDRB D 0 47
+	FrameIndex VDRB E 0 48
+	FrameIndex VDRB F 0 49
+	FrameIndex VDRB G 0 57
+	FrameIndex VDRB H 0 58
+	FrameIndex VDRB I 0 59
+	FrameIndex VDRB J 0 60
+	FrameIndex VDRB K 0 61
+	FrameIndex VDRB L 0 62
+	FrameIndex VDRB M 0 63
+	FrameIndex VDRB N 0 64
+	FrameIndex VDRB O 0 72
+	FrameIndex VDRB P 0 73
+	FrameIndex VDRB Q 0 74
+	FrameIndex VDRB R 0 75
+	FrameIndex VDRB S 0 76
+	FrameIndex VDRB T 0 77
+	FrameIndex VDRB U 0 78
+	FrameIndex VDRB V 0 79
+	FrameIndex VDRB W 0 87
+	FrameIndex VDRB X 0 88
+	FrameIndex VDRB Y 0 89
+	FrameIndex VDRB Z 0 90
+	FrameIndex VDRC A 0 91
+	FrameIndex VDRC B 0 92
+	FrameIndex VDRC C 0 93
+	FrameIndex VDRC D 0 94
+	FrameIndex VDRC E 0 107
+	FrameIndex VDRC F 0 108
+	FrameIndex VDRC G 0 109
+	FrameIndex VDRC H 0 110
+	FrameIndex VDRC I 0 111
+	FrameIndex VDRC J 0 112
+	FrameIndex VDRC K 0 113
+	FrameIndex VDRC L 0 114
+	FrameIndex VDRC T 0 125
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "pistol_helds.iqm"
+	SurfaceSkin 1 0 "pistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC M 1 11
+	FrameIndex VDRC M 0 11
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "shotgun_helds.iqm"
+	SurfaceSkin 1 0 "shotgun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC N 1 26
+	FrameIndex VDRC N 0 26
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "super_helds.iqm"
+	SurfaceSkin 1 0 "super.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC O 1 41
+	FrameIndex VDRC O 0 41
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "chaingun_helds.iqm"
+	SurfaceSkin 1 0 "chaingun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC P 1 56
+	FrameIndex VDRC P 0 56
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "rocket_helds.iqm"
+	SurfaceSkin 1 0 "rocket.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC Q 1 71
+	FrameIndex VDRC Q 0 71
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "plasma_helds.iqm"
+	SurfaceSkin 1 0 "plasma.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC R 1 86
+	FrameIndex VDRC R 0 86
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg.png"
+	Path "models/vdvr"
+	Model 1 "uacpistol_helds.iqm"
+	SurfaceSkin 1 0 "uacpistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDRC S 1 106
+	FrameIndex VDRC S 0 106
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTA A 0 121
+	FrameIndex VDTA B 0 122
+	FrameIndex VDTA C 0 123
+	FrameIndex VDTA D 0 124
+	FrameIndex VDTA E 0 0
+	FrameIndex VDTA F 0 118
+	FrameIndex VDTA G 0 119
+	FrameIndex VDTA H 0 120
+	FrameIndex VDTA I 0 12
+	FrameIndex VDTA J 0 13
+	FrameIndex VDTA K 0 14
+	FrameIndex VDTA L 0 15
+	FrameIndex VDTA M 0 16
+	FrameIndex VDTA N 0 17
+	FrameIndex VDTA O 0 18
+	FrameIndex VDTA P 0 19
+	FrameIndex VDTA Q 0 27
+	FrameIndex VDTA R 0 28
+	FrameIndex VDTA S 0 29
+	FrameIndex VDTA T 0 30
+	FrameIndex VDTA U 0 31
+	FrameIndex VDTA V 0 32
+	FrameIndex VDTA W 0 33
+	FrameIndex VDTA X 0 34
+	FrameIndex VDTA Y 0 42
+	FrameIndex VDTA Z 0 43
+	FrameIndex VDTB A 0 44
+	FrameIndex VDTB B 0 45
+	FrameIndex VDTB C 0 46
+	FrameIndex VDTB D 0 47
+	FrameIndex VDTB E 0 48
+	FrameIndex VDTB F 0 49
+	FrameIndex VDTB G 0 57
+	FrameIndex VDTB H 0 58
+	FrameIndex VDTB I 0 59
+	FrameIndex VDTB J 0 60
+	FrameIndex VDTB K 0 61
+	FrameIndex VDTB L 0 62
+	FrameIndex VDTB M 0 63
+	FrameIndex VDTB N 0 64
+	FrameIndex VDTB O 0 72
+	FrameIndex VDTB P 0 73
+	FrameIndex VDTB Q 0 74
+	FrameIndex VDTB R 0 75
+	FrameIndex VDTB S 0 76
+	FrameIndex VDTB T 0 77
+	FrameIndex VDTB U 0 78
+	FrameIndex VDTB V 0 79
+	FrameIndex VDTB W 0 87
+	FrameIndex VDTB X 0 88
+	FrameIndex VDTB Y 0 89
+	FrameIndex VDTB Z 0 90
+	FrameIndex VDTC A 0 91
+	FrameIndex VDTC B 0 92
+	FrameIndex VDTC C 0 93
+	FrameIndex VDTC D 0 94
+	FrameIndex VDTC E 0 107
+	FrameIndex VDTC F 0 108
+	FrameIndex VDTC G 0 109
+	FrameIndex VDTC H 0 110
+	FrameIndex VDTC I 0 111
+	FrameIndex VDTC J 0 112
+	FrameIndex VDTC K 0 113
+	FrameIndex VDTC L 0 114
+	FrameIndex VDTC T 0 125
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "pistol_helds.iqm"
+	SurfaceSkin 1 0 "pistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC M 1 11
+	FrameIndex VDTC M 0 11
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "shotgun_helds.iqm"
+	SurfaceSkin 1 0 "shotgun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC N 1 26
+	FrameIndex VDTC N 0 26
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "super_helds.iqm"
+	SurfaceSkin 1 0 "super.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC O 1 41
+	FrameIndex VDTC O 0 41
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "chaingun_helds.iqm"
+	SurfaceSkin 1 0 "chaingun.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC P 1 56
+	FrameIndex VDTC P 0 56
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "rocket_helds.iqm"
+	SurfaceSkin 1 0 "rocket.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC Q 1 71
+	FrameIndex VDTC Q 0 71
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "plasma_helds.iqm"
+	SurfaceSkin 1 0 "plasma.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC R 1 86
+	FrameIndex VDTC R 0 86
+}
+
+Model VDVR_FreeHand
+{
+	Path "models/rsqav"
+	Model 0 "vdvr_bones_right.iqm"
+	SurfaceSkin 0 0 "rsqav_dg_blue.png"
+	Path "models/vdvr"
+	Model 1 "uacpistol_helds.iqm"
+	SurfaceSkin 1 0 "uacpistol.png"
+	ModelsAreAttachments
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	FrameIndex VDTC S 1 106
+	FrameIndex VDTC S 0 106
+}

@@ -1,0 +1,10398 @@
+// what shows on the gun when a hand is near: written by forge2/partsmenu.py
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_bfg.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_chaingun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_fist.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_pistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_plasma.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_rocket.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_saw.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_shotgun.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_super.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_ring.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ A 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_spot.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ B 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_empty.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ C 0 0
+	FrameIndex VDZZ D 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_off.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZZ E 0 0
+	FrameIndex VDZZ F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_screen.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX A 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_box.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX K 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm0_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX B 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place0.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY A 0 0
+	FrameIndex VDZY B 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm1_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX C 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place1.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY C 0 0
+	FrameIndex VDZY D 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm2_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place2.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY E 0 0
+	FrameIndex VDZY F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm3_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX E 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place3.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY G 0 0
+	FrameIndex VDZY H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm4_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX F 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place4.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY I 0 0
+	FrameIndex VDZY J 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm5_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX G 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place5.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY K 0 0
+	FrameIndex VDZY L 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm6_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX H 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place6.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY M 0 0
+	FrameIndex VDZY N 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm7_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place7.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY O 0 0
+	FrameIndex VDZY P 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_arm8_uacpistol.md3"
+	SurfaceSkin 0 0 "tip_frame.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZX J 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "tip_place8.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDZY Q 0 0
+	FrameIndex VDZY R 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfront.md3"
+	SurfaceSkin 0 0 "part_fistfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY0 D 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY0 E 0 0
+	FrameIndex VDY0 F 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY0 G 0 0
+	FrameIndex VDY0 H 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfront_ghost.md3"
+	SurfaceSkin 0 0 "part_fistfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY0 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontsledge.md3"
+	SurfaceSkin 0 0 "part_fistfrontsledge_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY3 D 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontsledge_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY3 E 0 0
+	FrameIndex VDY3 F 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontsledge_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY3 G 0 0
+	FrameIndex VDY3 H 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontsledge_ghost.md3"
+	SurfaceSkin 0 0 "part_fistfrontsledge_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY3 I 0 0
+}
+
+
+
+
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontvolts.md3"
+	SurfaceSkin 0 0 "part_fistfrontvolts_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY5 D 0 0
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontvolts_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY5 E 0 0
+	FrameIndex VDY5 F 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontvolts_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY5 G 0 0
+	FrameIndex VDY5 H 0 1
+}
+
+Model VDVR_Fist
+{
+	Path "models/vdvr"
+	Model 0 "part_fistfrontvolts_ghost.md3"
+	SurfaceSkin 0 0 "part_fistfrontvolts_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY5 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrel.md3"
+	SurfaceSkin 0 0 "part_sawbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY8 D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY8 E 0 0
+	FrameIndex VDY8 F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY8 G 0 0
+	FrameIndex VDY8 H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_sawbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDY8 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrelhell.md3"
+	SurfaceSkin 0 0 "part_sawbarrelhell_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYB D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrelhell_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYB E 0 0
+	FrameIndex VDYB F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrelhell_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYB G 0 0
+	FrameIndex VDYB H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawbarrelhell_ghost.md3"
+	SurfaceSkin 0 0 "part_sawbarrelhell_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYB I 0 0
+}
+
+
+
+
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfront.md3"
+	SurfaceSkin 0 0 "part_sawfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYD D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYD E 0 0
+	FrameIndex VDYD F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYD G 0 0
+	FrameIndex VDYD H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfront_ghost.md3"
+	SurfaceSkin 0 0 "part_sawfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYD I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfronthorns.md3"
+	SurfaceSkin 0 0 "part_sawfronthorns_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYG D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfronthorns_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYG E 0 0
+	FrameIndex VDYG F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfronthorns_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYG G 0 0
+	FrameIndex VDYG H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawfronthorns_ghost.md3"
+	SurfaceSkin 0 0 "part_sawfronthorns_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYG I 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawstock.md3"
+	SurfaceSkin 0 0 "part_sawstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYH D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYH E 0 0
+	FrameIndex VDYH F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYH G 0 0
+	FrameIndex VDYH H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_sawstock_ghost.md3"
+	SurfaceSkin 0 0 "part_sawstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYH I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel.md3"
+	SurfaceSkin 0 0 "part_pistolbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO E 0 0
+	FrameIndex VDYO F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO G 0 0
+	FrameIndex VDYO H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel.md3"
+	SurfaceSkin 0 0 "part_pistolbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO E 0 0
+	FrameIndex VDYO F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO G 0 0
+	FrameIndex VDYO H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYO I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp.md3"
+	SurfaceSkin 0 0 "part_pistolbarrelcomp_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ E 0 0
+	FrameIndex VDYQ F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ G 0 0
+	FrameIndex VDYQ H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolbarrelcomp_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp.md3"
+	SurfaceSkin 0 0 "part_pistolbarrelcomp_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ E 0 0
+	FrameIndex VDYQ F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ G 0 0
+	FrameIndex VDYQ H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolbarrelcomp_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolbarrelcomp_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYQ I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront.md3"
+	SurfaceSkin 0 0 "part_pistolfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT E 0 0
+	FrameIndex VDYT F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT G 0 0
+	FrameIndex VDYT H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront.md3"
+	SurfaceSkin 0 0 "part_pistolfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT E 0 0
+	FrameIndex VDYT F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT G 0 0
+	FrameIndex VDYT H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolfront_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYT I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock.md3"
+	SurfaceSkin 0 0 "part_pistolstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX E 0 0
+	FrameIndex VDYX F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX G 0 0
+	FrameIndex VDYX H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock.md3"
+	SurfaceSkin 0 0 "part_pistolstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX E 0 0
+	FrameIndex VDYX F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX G 0 0
+	FrameIndex VDYX H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolstock_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDYX I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight.md3"
+	SurfaceSkin 0 0 "part_pistolsight_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 E 0 0
+	FrameIndex VDW1 F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 G 0 0
+	FrameIndex VDW1 H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolsight_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight.md3"
+	SurfaceSkin 0 0 "part_pistolsight_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 E 0 0
+	FrameIndex VDW1 F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 G 0 0
+	FrameIndex VDW1 H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsight_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolsight_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW1 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong.md3"
+	SurfaceSkin 0 0 "part_pistolmaglong_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 E 0 0
+	FrameIndex VDW5 F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 G 0 0
+	FrameIndex VDW5 H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolmaglong_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong.md3"
+	SurfaceSkin 0 0 "part_pistolmaglong_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 E 0 0
+	FrameIndex VDW5 F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 G 0 0
+	FrameIndex VDW5 H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolmaglong_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolmaglong_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW5 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 E 0 0
+	FrameIndex VDW7 F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 G 0 0
+	FrameIndex VDW7 H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 E 0 0
+	FrameIndex VDW7 F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 G 0 0
+	FrameIndex VDW7 H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDW7 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrelhorns_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB E 0 0
+	FrameIndex VDWB F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB G 0 0
+	FrameIndex VDWB H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrelhorns_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrelhorns_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB E 0 0
+	FrameIndex VDWB F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB G 0 0
+	FrameIndex VDWB H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolbarrelhorns_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolbarrelhorns_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWB I 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront.md3"
+	SurfaceSkin 0 0 "part_uacpistolfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC E 0 0
+	FrameIndex VDWC F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC G 0 0
+	FrameIndex VDWC H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront.md3"
+	SurfaceSkin 0 0 "part_uacpistolfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC E 0 0
+	FrameIndex VDWC F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC G 0 0
+	FrameIndex VDWC H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolfront_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWC I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock.md3"
+	SurfaceSkin 0 0 "part_uacpistolstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG E 0 0
+	FrameIndex VDWG F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG G 0 0
+	FrameIndex VDWG H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock.md3"
+	SurfaceSkin 0 0 "part_uacpistolstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG E 0 0
+	FrameIndex VDWG F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG G 0 0
+	FrameIndex VDWG H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolstock_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWG I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight.md3"
+	SurfaceSkin 0 0 "part_uacpistolsight_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK E 0 0
+	FrameIndex VDWK F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK G 0 0
+	FrameIndex VDWK H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolsight_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight.md3"
+	SurfaceSkin 0 0 "part_uacpistolsight_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK E 0 0
+	FrameIndex VDWK F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK G 0 0
+	FrameIndex VDWK H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsight_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolsight_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWK I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns.md3"
+	SurfaceSkin 0 0 "part_uacpistolsighthorns_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN E 0 0
+	FrameIndex VDWN F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN G 0 0
+	FrameIndex VDWN H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolsighthorns_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns.md3"
+	SurfaceSkin 0 0 "part_uacpistolsighthorns_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN E 0 0
+	FrameIndex VDWN F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN G 0 0
+	FrameIndex VDWN H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_uacpistolsighthorns_ghost.md3"
+	SurfaceSkin 0 0 "part_uacpistolsighthorns_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWN I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel.md3"
+	SurfaceSkin 0 0 "part_shotgunbarrel_glow.png"
+	Model 1 "fit_rocketbarrelfit_p0p0p0.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ D 0 0
+	FrameIndex VDWQ D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ E 0 0
+	FrameIndex VDWQ F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ G 0 0
+	FrameIndex VDWQ H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel.md3"
+	SurfaceSkin 0 0 "part_shotgunbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ E 0 0
+	FrameIndex VDWQ F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ G 0 0
+	FrameIndex VDWQ H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWQ I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench.md3"
+	SurfaceSkin 0 0 "part_shotgunbarreltrench_glow.png"
+	Model 1 "fit_rocketbarrelfit_p0p0p0.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT D 0 0
+	FrameIndex VDWT D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT E 0 0
+	FrameIndex VDWT F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT G 0 0
+	FrameIndex VDWT H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunbarreltrench_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench.md3"
+	SurfaceSkin 0 0 "part_shotgunbarreltrench_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT E 0 0
+	FrameIndex VDWT F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT G 0 0
+	FrameIndex VDWT H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunbarreltrench_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunbarreltrench_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWT I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunfront.md3"
+	SurfaceSkin 0 0 "part_shotgunfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWV D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWV E 0 0
+	FrameIndex VDWV F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWV G 0 0
+	FrameIndex VDWV H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunfront_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDWV I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Model 1 "fit_bfgstockfit_m760p0p0.md3"
+	SurfaceSkin 1 0 "part_bfgstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+	FrameIndex VDI0 D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Model 1 "fit_chaingunstockfit_m340p0p0.md3"
+	SurfaceSkin 1 0 "part_chaingunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+	FrameIndex VDI0 D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Model 1 "fit_plasmastockfit_m250p0p0.md3"
+	SurfaceSkin 1 0 "part_plasmastockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+	FrameIndex VDI0 D 1 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Model 1 "fit_rocketstockfit_m670p0m633.md3"
+	SurfaceSkin 1 0 "part_rocketstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+	FrameIndex VDI0 D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_glow.png"
+	Model 1 "fit_superstockfit_m195p0p0.md3"
+	SurfaceSkin 1 0 "part_superstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 D 0 0
+	FrameIndex VDI0 D 1 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 E 0 0
+	FrameIndex VDI0 F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 G 0 0
+	FrameIndex VDI0 H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI0 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Model 1 "fit_bfgstockfit_m760p0p0.md3"
+	SurfaceSkin 1 0 "part_bfgstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+	FrameIndex VDI2 D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Model 1 "fit_chaingunstockfit_m340p0p0.md3"
+	SurfaceSkin 1 0 "part_chaingunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+	FrameIndex VDI2 D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Model 1 "fit_plasmastockfit_m250p0p0.md3"
+	SurfaceSkin 1 0 "part_plasmastockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+	FrameIndex VDI2 D 1 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Model 1 "fit_rocketstockfit_m670p0m633.md3"
+	SurfaceSkin 1 0 "part_rocketstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+	FrameIndex VDI2 D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_glow.png"
+	Model 1 "fit_superstockfit_m195p0p0.md3"
+	SurfaceSkin 1 0 "part_superstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 D 0 0
+	FrameIndex VDI2 D 1 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 E 0 0
+	FrameIndex VDI2 F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 G 0 0
+	FrameIndex VDI2 H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_shotgunstocksawn_ghost.md3"
+	SurfaceSkin 0 0 "part_shotgunstocksawn_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI2 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel.md3"
+	SurfaceSkin 0 0 "part_superbarrel_glow.png"
+	Model 1 "fit_rocketbarrelfit_p0p0p0.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 D 0 0
+	FrameIndex VDI6 D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 E 0 0
+	FrameIndex VDI6 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 G 0 0
+	FrameIndex VDI6 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel.md3"
+	SurfaceSkin 0 0 "part_superbarrel_glow.png"
+	Model 1 "fit_shotgunbarrelfit_p195p0p60.md3"
+	SurfaceSkin 1 0 "part_shotgunbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 D 0 0
+	FrameIndex VDI6 D 1 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 E 0 0
+	FrameIndex VDI6 F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 G 0 0
+	FrameIndex VDI6 H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel.md3"
+	SurfaceSkin 0 0 "part_superbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 E 0 0
+	FrameIndex VDI6 F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 G 0 0
+	FrameIndex VDI6 H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI6 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_glow.png"
+	Model 1 "fit_rocketbarrelfit_p0p0p0.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 D 0 0
+	FrameIndex VDI8 D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 E 0 0
+	FrameIndex VDI8 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 G 0 0
+	FrameIndex VDI8 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_glow.png"
+	Model 1 "fit_shotgunbarrelfit_p195p0p60.md3"
+	SurfaceSkin 1 0 "part_shotgunbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 D 0 0
+	FrameIndex VDI8 D 1 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 E 0 0
+	FrameIndex VDI8 F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 G 0 0
+	FrameIndex VDI8 H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 E 0 0
+	FrameIndex VDI8 F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 G 0 0
+	FrameIndex VDI8 H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superbarrelshort_ghost.md3"
+	SurfaceSkin 0 0 "part_superbarrelshort_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDI8 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superfront.md3"
+	SurfaceSkin 0 0 "part_superfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIC D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIC E 0 0
+	FrameIndex VDIC F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIC G 0 0
+	FrameIndex VDIC H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superfront_ghost.md3"
+	SurfaceSkin 0 0 "part_superfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIC I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Model 1 "fit_bfgstockfit_m760p0p0.md3"
+	SurfaceSkin 1 0 "part_bfgstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+	FrameIndex VDIH D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Model 1 "fit_chaingunstockfit_m340p0p0.md3"
+	SurfaceSkin 1 0 "part_chaingunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+	FrameIndex VDIH D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Model 1 "fit_plasmastockfit_m250p0p0.md3"
+	SurfaceSkin 1 0 "part_plasmastockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+	FrameIndex VDIH D 1 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Model 1 "fit_rocketstockfit_m670p0m633.md3"
+	SurfaceSkin 1 0 "part_rocketstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+	FrameIndex VDIH D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Model 1 "fit_shotgunstockfit_m195p0p0.md3"
+	SurfaceSkin 1 0 "part_shotgunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+	FrameIndex VDIH D 1 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock.md3"
+	SurfaceSkin 0 0 "part_superstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH E 0 0
+	FrameIndex VDIH F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH G 0 0
+	FrameIndex VDIH H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstock_ghost.md3"
+	SurfaceSkin 0 0 "part_superstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIH I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Model 1 "fit_bfgstockfit_m760p0p0.md3"
+	SurfaceSkin 1 0 "part_bfgstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+	FrameIndex VDIJ D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Model 1 "fit_chaingunstockfit_m340p0p0.md3"
+	SurfaceSkin 1 0 "part_chaingunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+	FrameIndex VDIJ D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Model 1 "fit_plasmastockfit_m250p0p0.md3"
+	SurfaceSkin 1 0 "part_plasmastockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+	FrameIndex VDIJ D 1 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Model 1 "fit_rocketstockfit_m670p0m633.md3"
+	SurfaceSkin 1 0 "part_rocketstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+	FrameIndex VDIJ D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Model 1 "fit_shotgunstockfit_m195p0p0.md3"
+	SurfaceSkin 1 0 "part_shotgunstockfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+	FrameIndex VDIJ D 1 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround.md3"
+	SurfaceSkin 0 0 "part_superstockround_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ E 0 0
+	FrameIndex VDIJ F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ G 0 0
+	FrameIndex VDIJ H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_superstockround_ghost.md3"
+	SurfaceSkin 0 0 "part_superstockround_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIJ I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrel.md3"
+	SurfaceSkin 0 0 "part_chaingunbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIM D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIM E 0 0
+	FrameIndex VDIM F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIM G 0 0
+	FrameIndex VDIM H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIM I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrelthree.md3"
+	SurfaceSkin 0 0 "part_chaingunbarrelthree_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIP D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrelthree_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIP E 0 0
+	FrameIndex VDIP F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrelthree_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIP G 0 0
+	FrameIndex VDIP H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunbarrelthree_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunbarrelthree_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIP I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_glow.png"
+	Model 1 "fit_bfgfrontfit_p0p0m100.md3"
+	SurfaceSkin 1 0 "part_bfgfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS D 0 0
+	FrameIndex VDIS D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS E 0 0
+	FrameIndex VDIS F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS G 0 0
+	FrameIndex VDIS H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS E 0 0
+	FrameIndex VDIS F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS G 0 0
+	FrameIndex VDIS H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_glow.png"
+	Model 1 "fit_rocketfrontfit_p0p0m170.md3"
+	SurfaceSkin 1 0 "part_rocketfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS D 0 0
+	FrameIndex VDIS D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS E 0 0
+	FrameIndex VDIS F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS G 0 0
+	FrameIndex VDIS H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunfront_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIS I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunstock.md3"
+	SurfaceSkin 0 0 "part_chaingunstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIX D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIX E 0 0
+	FrameIndex VDIX F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIX G 0 0
+	FrameIndex VDIX H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunstock_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDIX I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunmagcrate.md3"
+	SurfaceSkin 0 0 "part_chaingunmagcrate_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH2 D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunmagcrate_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH2 E 0 0
+	FrameIndex VDH2 F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunmagcrate_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH2 G 0 0
+	FrameIndex VDH2 H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_chaingunmagcrate_ghost.md3"
+	SurfaceSkin 0 0 "part_chaingunmagcrate_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH2 I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrel.md3"
+	SurfaceSkin 0 0 "part_rocketbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH3 D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH3 E 0 0
+	FrameIndex VDH3 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH3 G 0 0
+	FrameIndex VDH3 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH3 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrelmaw.md3"
+	SurfaceSkin 0 0 "part_rocketbarrelmaw_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH6 D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrelmaw_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH6 E 0 0
+	FrameIndex VDH6 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrelmaw_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH6 G 0 0
+	FrameIndex VDH6 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketbarrelmaw_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketbarrelmaw_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH6 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront.md3"
+	SurfaceSkin 0 0 "part_rocketfront_glow.png"
+	Model 1 "fit_bfgfrontfit_p0p0m162.md3"
+	SurfaceSkin 1 0 "part_bfgfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 D 0 0
+	FrameIndex VDH9 D 1 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 E 0 0
+	FrameIndex VDH9 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 G 0 0
+	FrameIndex VDH9 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront.md3"
+	SurfaceSkin 0 0 "part_rocketfront_glow.png"
+	Model 1 "fit_chaingunfrontfit_m250p0m162.md3"
+	SurfaceSkin 1 0 "part_chaingunfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 D 0 0
+	FrameIndex VDH9 D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 E 0 0
+	FrameIndex VDH9 F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 G 0 0
+	FrameIndex VDH9 H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront.md3"
+	SurfaceSkin 0 0 "part_rocketfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 E 0 0
+	FrameIndex VDH9 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 G 0 0
+	FrameIndex VDH9 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketfront_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDH9 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstock.md3"
+	SurfaceSkin 0 0 "part_rocketstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHE D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHE E 0 0
+	FrameIndex VDHE F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHE G 0 0
+	FrameIndex VDHE H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstock_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHE I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstockquiver.md3"
+	SurfaceSkin 0 0 "part_rocketstockquiver_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHH D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstockquiver_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHH E 0 0
+	FrameIndex VDHH F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstockquiver_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHH G 0 0
+	FrameIndex VDHH H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_rocketstockquiver_ghost.md3"
+	SurfaceSkin 0 0 "part_rocketstockquiver_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHH I 0 0
+}
+
+
+
+
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel.md3"
+	SurfaceSkin 0 0 "part_plasmabarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ E 0 0
+	FrameIndex VDHJ F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ G 0 0
+	FrameIndex VDHJ H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmabarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel.md3"
+	SurfaceSkin 0 0 "part_plasmabarrel_glow.png"
+	Model 1 "fit_rocketbarrelfit_p3285p0m300.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ D 0 0
+	FrameIndex VDHJ D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ E 0 0
+	FrameIndex VDHJ F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ G 0 0
+	FrameIndex VDHJ H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmabarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHJ I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish.md3"
+	SurfaceSkin 0 0 "part_plasmabarreldish_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN E 0 0
+	FrameIndex VDHN F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN G 0 0
+	FrameIndex VDHN H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmabarreldish_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish.md3"
+	SurfaceSkin 0 0 "part_plasmabarreldish_glow.png"
+	Model 1 "fit_rocketbarrelfit_p3285p0m300.md3"
+	SurfaceSkin 1 0 "part_rocketbarrelfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN D 0 0
+	FrameIndex VDHN D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN E 0 0
+	FrameIndex VDHN F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN G 0 0
+	FrameIndex VDHN H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmabarreldish_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmabarreldish_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHN I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmafront.md3"
+	SurfaceSkin 0 0 "part_plasmafront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHP D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmafront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHP E 0 0
+	FrameIndex VDHP F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmafront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHP G 0 0
+	FrameIndex VDHP H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmafront_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmafront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHP I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmastock.md3"
+	SurfaceSkin 0 0 "part_plasmastock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHU D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmastock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHU E 0 0
+	FrameIndex VDHU F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmastock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHU G 0 0
+	FrameIndex VDHU H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmastock_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmastock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHU I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmamagpack.md3"
+	SurfaceSkin 0 0 "part_plasmamagpack_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHZ D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmamagpack_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHZ E 0 0
+	FrameIndex VDHZ F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmamagpack_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHZ G 0 0
+	FrameIndex VDHZ H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_plasmamagpack_ghost.md3"
+	SurfaceSkin 0 0 "part_plasmamagpack_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDHZ I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrel.md3"
+	SurfaceSkin 0 0 "part_bfgbarrel_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG0 D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrel_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG0 E 0 0
+	FrameIndex VDG0 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrel_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG0 G 0 0
+	FrameIndex VDG0 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrel_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgbarrel_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG0 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrelorgan.md3"
+	SurfaceSkin 0 0 "part_bfgbarrelorgan_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG3 D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrelorgan_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG3 E 0 0
+	FrameIndex VDG3 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrelorgan_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG3 G 0 0
+	FrameIndex VDG3 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgbarrelorgan_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgbarrelorgan_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG3 I 0 0
+}
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront.md3"
+	SurfaceSkin 0 0 "part_bfgfront_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 E 0 0
+	FrameIndex VDG6 F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 G 0 0
+	FrameIndex VDG6 H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront.md3"
+	SurfaceSkin 0 0 "part_bfgfront_glow.png"
+	Model 1 "fit_chaingunfrontfit_m300p0m100.md3"
+	SurfaceSkin 1 0 "part_chaingunfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 D 0 0
+	FrameIndex VDG6 D 1 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 E 0 0
+	FrameIndex VDG6 F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 G 0 0
+	FrameIndex VDG6 H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront.md3"
+	SurfaceSkin 0 0 "part_bfgfront_glow.png"
+	Model 1 "fit_rocketfrontfit_m500p0m170.md3"
+	SurfaceSkin 1 0 "part_rocketfrontfit.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 D 0 0
+	FrameIndex VDG6 D 1 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 E 0 0
+	FrameIndex VDG6 F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 G 0 0
+	FrameIndex VDG6 H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgfront_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgfront_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDG6 I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstock.md3"
+	SurfaceSkin 0 0 "part_bfgstock_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGB D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstock_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGB E 0 0
+	FrameIndex VDGB F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstock_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGB G 0 0
+	FrameIndex VDGB H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstock_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgstock_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGB I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstockflasks.md3"
+	SurfaceSkin 0 0 "part_bfgstockflasks_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGF D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstockflasks_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGF E 0 0
+	FrameIndex VDGF F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstockflasks_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGF G 0 0
+	FrameIndex VDGF H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_bfgstockflasks_ghost.md3"
+	SurfaceSkin 0 0 "part_bfgstockflasks_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGF I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_holo.md3"
+	SurfaceSkin 0 0 "part_holo_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG E 0 0
+	FrameIndex VDGG F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG G 0 0
+	FrameIndex VDGG H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_holo_ghost.md3"
+	SurfaceSkin 0 0 "part_holo_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGG I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot.md3"
+	SurfaceSkin 0 0 "part_reddot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH E 0 0
+	FrameIndex VDGH F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH G 0 0
+	FrameIndex VDGH H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_reddot_ghost.md3"
+	SurfaceSkin 0 0 "part_reddot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGH I 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot.md3"
+	SurfaceSkin 0 0 "part_pistoldot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI E 0 0
+	FrameIndex VDGI F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI G 0 0
+	FrameIndex VDGI H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_ghost.md3"
+	SurfaceSkin 0 0 "part_pistoldot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot.md3"
+	SurfaceSkin 0 0 "part_pistoldot_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI E 0 0
+	FrameIndex VDGI F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI G 0 0
+	FrameIndex VDGI H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistoldot_ghost.md3"
+	SurfaceSkin 0 0 "part_pistoldot_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGI I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox.md3"
+	SurfaceSkin 0 0 "part_laserbox_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ E 0 0
+	FrameIndex VDGJ F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ G 0 0
+	FrameIndex VDGJ H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_laserbox_ghost.md3"
+	SurfaceSkin 0 0 "part_laserbox_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGJ I 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip.md3"
+	SurfaceSkin 0 0 "part_foregrip_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK E 0 0
+	FrameIndex VDGK F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK G 0 0
+	FrameIndex VDGK H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_foregrip_ghost.md3"
+	SurfaceSkin 0 0 "part_foregrip_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGK I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor.md3"
+	SurfaceSkin 0 0 "part_suppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL E 0 0
+	FrameIndex VDGL F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL G 0 0
+	FrameIndex VDGL H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_suppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor.md3"
+	SurfaceSkin 0 0 "part_suppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL E 0 0
+	FrameIndex VDGL F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL G 0 0
+	FrameIndex VDGL H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_suppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor.md3"
+	SurfaceSkin 0 0 "part_suppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL E 0 0
+	FrameIndex VDGL F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL G 0 0
+	FrameIndex VDGL H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_suppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor.md3"
+	SurfaceSkin 0 0 "part_suppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL E 0 0
+	FrameIndex VDGL F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL G 0 0
+	FrameIndex VDGL H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_suppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_suppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGL I 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor.md3"
+	SurfaceSkin 0 0 "part_pistolsuppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM E 0 0
+	FrameIndex VDGM F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM G 0 0
+	FrameIndex VDGM H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolsuppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor.md3"
+	SurfaceSkin 0 0 "part_pistolsuppressor_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM E 0 0
+	FrameIndex VDGM F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM G 0 0
+	FrameIndex VDGM H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_pistolsuppressor_ghost.md3"
+	SurfaceSkin 0 0 "part_pistolsuppressor_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGM I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS E 0 0
+	FrameIndex VDGS F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS G 0 0
+	FrameIndex VDGS H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchunderlantern_ghost.md3"
+	SurfaceSkin 0 0 "part_benchunderlantern_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGS I 0 0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Bfg
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Chaingun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Pistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Plasma
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Rocket
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Saw
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Shotgun
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_Super
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_glow.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY D 0 0
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_name.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY E 0 0
+	FrameIndex VDGY F 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_next.md3"
+	SurfaceSkin 0 0 "tip.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY G 0 0
+	FrameIndex VDGY H 0 1
+}
+
+Model VDVR_UacPistol
+{
+	Path "models/vdvr"
+	Model 0 "part_benchcharmdice_ghost.md3"
+	SurfaceSkin 0 0 "part_benchcharmdice_ghost.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -30.0 -5.0
+	NoInterpolation
+	FrameIndex VDGY I 0 0
+}

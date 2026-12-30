@@ -1,0 +1,1182 @@
+// written by forge2/looks.py: do not edit
+// at 5d8e619804723fef67d2 1c2c76792a1ddafb24cd
+material texture "models/vdvr/look/bfg.png"
+{
+	normal "models/vdvr/bfg_n.png"
+	specular "models/vdvr/bfg_s.png"
+	texture f2rough "models/vdvr/bfg_r.png"
+	texture f2metal "models/vdvr/bfg_m.png"
+	brightmap "models/vdvr/bfg_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine_pulse.fp"
+	texture F2SKIN "models/vdvr/bfg.png"
+	texture F2AT "models/vdvr/look/bfg_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at ef1da24606c3e47b8332 a21a9420eec2a163981c
+material texture "models/vdvr/look/chaingun.png"
+{
+	normal "models/vdvr/chaingun_n.png"
+	specular "models/vdvr/chaingun_s.png"
+	texture f2rough "models/vdvr/chaingun_r.png"
+	texture f2metal "models/vdvr/chaingun_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/chaingun.png"
+	texture F2AT "models/vdvr/look/chaingun_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at dac999c0b61e33b8b17f ba2af00f648a815e4c75
+material texture "models/vdvr/look/fist.png"
+{
+	normal "models/vdvr/fist_n.png"
+	specular "models/vdvr/fist_s.png"
+	texture f2rough "models/vdvr/fist_r.png"
+	texture f2metal "models/vdvr/fist_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/fist.png"
+	texture F2AT "models/vdvr/look/fist_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b42d3e3d1b642acbb650 6050cee8dfd9b346d450
+material texture "models/vdvr/look/part_benchcharmdice.png"
+{
+	normal "models/vdvr/part_benchcharmdice_n.png"
+	specular "models/vdvr/part_benchcharmdice_s.png"
+	texture f2rough "models/vdvr/part_benchcharmdice_r.png"
+	texture f2metal "models/vdvr/part_benchcharmdice_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_benchcharmdice.png"
+	texture F2AT "models/vdvr/look/part_benchcharmdice_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 10e308f6fed545a1fed0 ef4bcf6125c5cba0f1a0
+material texture "models/vdvr/look/part_benchunderlantern.png"
+{
+	normal "models/vdvr/part_benchunderlantern_n.png"
+	specular "models/vdvr/part_benchunderlantern_s.png"
+	texture f2rough "models/vdvr/part_benchunderlantern_r.png"
+	texture f2metal "models/vdvr/part_benchunderlantern_m.png"
+	brightmap "models/vdvr/part_benchunderlantern_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_benchunderlantern.png"
+	texture F2AT "models/vdvr/look/part_benchunderlantern_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 22242f76830f717833c5 1f4caed14a4ee5a6753f
+material texture "models/vdvr/look/part_bfgbarrel.png"
+{
+	normal "models/vdvr/part_bfgbarrel_n.png"
+	specular "models/vdvr/part_bfgbarrel_s.png"
+	texture f2rough "models/vdvr/part_bfgbarrel_r.png"
+	texture f2metal "models/vdvr/part_bfgbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgbarrel.png"
+	texture F2AT "models/vdvr/look/part_bfgbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 2de4d23daeb9d0f90f17 7d9a9a04a91baf5748b9
+material texture "models/vdvr/look/part_bfgbarrelorgan.png"
+{
+	normal "models/vdvr/part_bfgbarrelorgan_n.png"
+	specular "models/vdvr/part_bfgbarrelorgan_s.png"
+	texture f2rough "models/vdvr/part_bfgbarrelorgan_r.png"
+	texture f2metal "models/vdvr/part_bfgbarrelorgan_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgbarrelorgan.png"
+	texture F2AT "models/vdvr/look/part_bfgbarrelorgan_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 6e337dd589d08607c7a3 2e7d1dd3cd0f7aa6a36a
+material texture "models/vdvr/look/part_bfgfront.png"
+{
+	normal "models/vdvr/part_bfgfront_n.png"
+	specular "models/vdvr/part_bfgfront_s.png"
+	texture f2rough "models/vdvr/part_bfgfront_r.png"
+	texture f2metal "models/vdvr/part_bfgfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgfront.png"
+	texture F2AT "models/vdvr/look/part_bfgfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 859d32f72523b07067a1 3b6e309c33ba7dfde5b8
+material texture "models/vdvr/look/part_bfgfrontfit.png"
+{
+	normal "models/vdvr/part_bfgfrontfit_n.png"
+	specular "models/vdvr/part_bfgfrontfit_s.png"
+	texture f2rough "models/vdvr/part_bfgfrontfit_r.png"
+	texture f2metal "models/vdvr/part_bfgfrontfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgfrontfit.png"
+	texture F2AT "models/vdvr/look/part_bfgfrontfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 56326d30169777a2aa0e 53cbecc4bb32d95f123f
+material texture "models/vdvr/look/part_bfgstock.png"
+{
+	normal "models/vdvr/part_bfgstock_n.png"
+	specular "models/vdvr/part_bfgstock_s.png"
+	texture f2rough "models/vdvr/part_bfgstock_r.png"
+	texture f2metal "models/vdvr/part_bfgstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgstock.png"
+	texture F2AT "models/vdvr/look/part_bfgstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at ffcc7402175ca6459c9c cac3599d688e05d09e9c
+material texture "models/vdvr/look/part_bfgstockfit.png"
+{
+	normal "models/vdvr/part_bfgstockfit_n.png"
+	specular "models/vdvr/part_bfgstockfit_s.png"
+	texture f2rough "models/vdvr/part_bfgstockfit_r.png"
+	texture f2metal "models/vdvr/part_bfgstockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgstockfit.png"
+	texture F2AT "models/vdvr/look/part_bfgstockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 9b18a64df65e587fd28c 0865f9cc5fa425c34b0b
+material texture "models/vdvr/look/part_bfgstockflasks.png"
+{
+	normal "models/vdvr/part_bfgstockflasks_n.png"
+	specular "models/vdvr/part_bfgstockflasks_s.png"
+	texture f2rough "models/vdvr/part_bfgstockflasks_r.png"
+	texture f2metal "models/vdvr/part_bfgstockflasks_m.png"
+	brightmap "models/vdvr/part_bfgstockflasks_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_bfgstockflasks.png"
+	texture F2AT "models/vdvr/look/part_bfgstockflasks_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at bcac59b7ef2747e08d3e 24ab93ed368e682b97d5
+material texture "models/vdvr/look/part_chaingunbarrel.png"
+{
+	normal "models/vdvr/part_chaingunbarrel_n.png"
+	specular "models/vdvr/part_chaingunbarrel_s.png"
+	texture f2rough "models/vdvr/part_chaingunbarrel_r.png"
+	texture f2metal "models/vdvr/part_chaingunbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunbarrel.png"
+	texture F2AT "models/vdvr/look/part_chaingunbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b068faa752c4b3f9201e a15085f4e815a4d6bec0
+material texture "models/vdvr/look/part_chaingunbarrelthree.png"
+{
+	normal "models/vdvr/part_chaingunbarrelthree_n.png"
+	specular "models/vdvr/part_chaingunbarrelthree_s.png"
+	texture f2rough "models/vdvr/part_chaingunbarrelthree_r.png"
+	texture f2metal "models/vdvr/part_chaingunbarrelthree_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunbarrelthree.png"
+	texture F2AT "models/vdvr/look/part_chaingunbarrelthree_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 06c0fa01672da1873d0d 6ac9283a72a0e4896666
+material texture "models/vdvr/look/part_chaingunfront.png"
+{
+	normal "models/vdvr/part_chaingunfront_n.png"
+	specular "models/vdvr/part_chaingunfront_s.png"
+	texture f2rough "models/vdvr/part_chaingunfront_r.png"
+	texture f2metal "models/vdvr/part_chaingunfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunfront.png"
+	texture F2AT "models/vdvr/look/part_chaingunfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 4a117d429164f061cc3a da37a374bf24757392cd
+material texture "models/vdvr/look/part_chaingunfrontfit.png"
+{
+	normal "models/vdvr/part_chaingunfrontfit_n.png"
+	specular "models/vdvr/part_chaingunfrontfit_s.png"
+	texture f2rough "models/vdvr/part_chaingunfrontfit_r.png"
+	texture f2metal "models/vdvr/part_chaingunfrontfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunfrontfit.png"
+	texture F2AT "models/vdvr/look/part_chaingunfrontfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 555b08955a0b51c81356 65ad3bcc476323ff036e
+material texture "models/vdvr/look/part_chaingunmagcrate.png"
+{
+	normal "models/vdvr/part_chaingunmagcrate_n.png"
+	specular "models/vdvr/part_chaingunmagcrate_s.png"
+	texture f2rough "models/vdvr/part_chaingunmagcrate_r.png"
+	texture f2metal "models/vdvr/part_chaingunmagcrate_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunmagcrate.png"
+	texture F2AT "models/vdvr/look/part_chaingunmagcrate_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at a850b7d1c96495a75c06 6c11449d247dbcd5740a
+material texture "models/vdvr/look/part_chaingunstock.png"
+{
+	normal "models/vdvr/part_chaingunstock_n.png"
+	specular "models/vdvr/part_chaingunstock_s.png"
+	texture f2rough "models/vdvr/part_chaingunstock_r.png"
+	texture f2metal "models/vdvr/part_chaingunstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunstock.png"
+	texture F2AT "models/vdvr/look/part_chaingunstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 40e5123e2cbb4c2e4bb8 757082e984cbcd5dc665
+material texture "models/vdvr/look/part_chaingunstockfit.png"
+{
+	normal "models/vdvr/part_chaingunstockfit_n.png"
+	specular "models/vdvr/part_chaingunstockfit_s.png"
+	texture f2rough "models/vdvr/part_chaingunstockfit_r.png"
+	texture f2metal "models/vdvr/part_chaingunstockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_chaingunstockfit.png"
+	texture F2AT "models/vdvr/look/part_chaingunstockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 1a24f4c97bccae63a246 be07536c517dc844b819
+material texture "models/vdvr/look/part_fistfront.png"
+{
+	normal "models/vdvr/part_fistfront_n.png"
+	specular "models/vdvr/part_fistfront_s.png"
+	texture f2rough "models/vdvr/part_fistfront_r.png"
+	texture f2metal "models/vdvr/part_fistfront_m.png"
+	brightmap "models/vdvr/part_fistfront_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_fistfront.png"
+	texture F2AT "models/vdvr/look/part_fistfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 15f60ff306999137b568 78e0f3ccdf18c0cca874
+material texture "models/vdvr/look/part_fistfrontsledge.png"
+{
+	normal "models/vdvr/part_fistfrontsledge_n.png"
+	specular "models/vdvr/part_fistfrontsledge_s.png"
+	texture f2rough "models/vdvr/part_fistfrontsledge_r.png"
+	texture f2metal "models/vdvr/part_fistfrontsledge_m.png"
+	brightmap "models/vdvr/part_fistfrontsledge_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_fistfrontsledge.png"
+	texture F2AT "models/vdvr/look/part_fistfrontsledge_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 68f0a4abc00d0d13df4a 96f3bfeea2d099e6bcf9
+material texture "models/vdvr/look/part_fistfrontvolts.png"
+{
+	normal "models/vdvr/part_fistfrontvolts_n.png"
+	specular "models/vdvr/part_fistfrontvolts_s.png"
+	texture f2rough "models/vdvr/part_fistfrontvolts_r.png"
+	texture f2metal "models/vdvr/part_fistfrontvolts_m.png"
+	brightmap "models/vdvr/part_fistfrontvolts_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_fistfrontvolts.png"
+	texture F2AT "models/vdvr/look/part_fistfrontvolts_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 5c715e5a259018a24fe6 66a0e11a8c2090061de5
+material texture "models/vdvr/look/part_foregrip.png"
+{
+	normal "models/vdvr/part_foregrip_n.png"
+	specular "models/vdvr/part_foregrip_s.png"
+	texture f2rough "models/vdvr/part_foregrip_r.png"
+	texture f2metal "models/vdvr/part_foregrip_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_foregrip.png"
+	texture F2AT "models/vdvr/look/part_foregrip_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 6b9e538673e238fa8bf4 fb7142ff710d865b25db
+material texture "models/vdvr/look/part_holo.png"
+{
+	normal "models/vdvr/part_holo_n.png"
+	specular "models/vdvr/part_holo_s.png"
+	texture f2rough "models/vdvr/part_holo_r.png"
+	texture f2metal "models/vdvr/part_holo_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_holo.png"
+	texture F2AT "models/vdvr/look/part_holo_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 438b1b64b158abbde4bd f12d90d794d4c872666c
+material texture "models/vdvr/look/part_laserbox.png"
+{
+	normal "models/vdvr/part_laserbox_n.png"
+	specular "models/vdvr/part_laserbox_s.png"
+	texture f2rough "models/vdvr/part_laserbox_r.png"
+	texture f2metal "models/vdvr/part_laserbox_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_laserbox.png"
+	texture F2AT "models/vdvr/look/part_laserbox_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at e03bd9787dabb5af5e4f 0922e3905bbca50f1c4f
+material texture "models/vdvr/look/part_pistolbarrel.png"
+{
+	normal "models/vdvr/part_pistolbarrel_n.png"
+	specular "models/vdvr/part_pistolbarrel_s.png"
+	texture f2rough "models/vdvr/part_pistolbarrel_r.png"
+	texture f2metal "models/vdvr/part_pistolbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolbarrel.png"
+	texture F2AT "models/vdvr/look/part_pistolbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at c0d5dbe6d98a9bba83fc 10f12ea8bba08294d90e
+material texture "models/vdvr/look/part_pistolbarrelcomp.png"
+{
+	normal "models/vdvr/part_pistolbarrelcomp_n.png"
+	specular "models/vdvr/part_pistolbarrelcomp_s.png"
+	texture f2rough "models/vdvr/part_pistolbarrelcomp_r.png"
+	texture f2metal "models/vdvr/part_pistolbarrelcomp_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolbarrelcomp.png"
+	texture F2AT "models/vdvr/look/part_pistolbarrelcomp_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at cf3a2f14db157338fb9b cb6c3859f401008f2569
+material texture "models/vdvr/look/part_pistolfront.png"
+{
+	normal "models/vdvr/part_pistolfront_n.png"
+	specular "models/vdvr/part_pistolfront_s.png"
+	texture f2rough "models/vdvr/part_pistolfront_r.png"
+	texture f2metal "models/vdvr/part_pistolfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolfront.png"
+	texture F2AT "models/vdvr/look/part_pistolfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 498abef62ee81e08c2a5 e116ee6454ac4936c29e
+material texture "models/vdvr/look/part_pistolmaglong.png"
+{
+	normal "models/vdvr/part_pistolmaglong_n.png"
+	specular "models/vdvr/part_pistolmaglong_s.png"
+	texture f2rough "models/vdvr/part_pistolmaglong_r.png"
+	texture f2metal "models/vdvr/part_pistolmaglong_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolmaglong.png"
+	texture F2AT "models/vdvr/look/part_pistolmaglong_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 95b238b95d8cb9fd8784 5beaa3344ac14ab0837d
+material texture "models/vdvr/look/part_pistolsight.png"
+{
+	normal "models/vdvr/part_pistolsight_n.png"
+	specular "models/vdvr/part_pistolsight_s.png"
+	texture f2rough "models/vdvr/part_pistolsight_r.png"
+	texture f2metal "models/vdvr/part_pistolsight_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolsight.png"
+	texture F2AT "models/vdvr/look/part_pistolsight_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b7fd3e7bc11376f0a110 9c158c35d5523be129c5
+material texture "models/vdvr/look/part_pistolstock.png"
+{
+	normal "models/vdvr/part_pistolstock_n.png"
+	specular "models/vdvr/part_pistolstock_s.png"
+	texture f2rough "models/vdvr/part_pistolstock_r.png"
+	texture f2metal "models/vdvr/part_pistolstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolstock.png"
+	texture F2AT "models/vdvr/look/part_pistolstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 62958a5bd297a4faa1f1 248f690647e5dcea689b
+material texture "models/vdvr/look/part_pistolsuppressor.png"
+{
+	normal "models/vdvr/part_pistolsuppressor_n.png"
+	specular "models/vdvr/part_pistolsuppressor_s.png"
+	texture f2rough "models/vdvr/part_pistolsuppressor_r.png"
+	texture f2metal "models/vdvr/part_pistolsuppressor_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_pistolsuppressor.png"
+	texture F2AT "models/vdvr/look/part_pistolsuppressor_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 9f7db94207dc297b6e18 db10c8e0a662719fa8b3
+material texture "models/vdvr/look/part_plasmabarrel.png"
+{
+	normal "models/vdvr/part_plasmabarrel_n.png"
+	specular "models/vdvr/part_plasmabarrel_s.png"
+	texture f2rough "models/vdvr/part_plasmabarrel_r.png"
+	texture f2metal "models/vdvr/part_plasmabarrel_m.png"
+	brightmap "models/vdvr/part_plasmabarrel_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmabarrel.png"
+	texture F2AT "models/vdvr/look/part_plasmabarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at d664259f5e116378ae53 0f6256c73f75e64300e5
+material texture "models/vdvr/look/part_plasmabarreldish.png"
+{
+	normal "models/vdvr/part_plasmabarreldish_n.png"
+	specular "models/vdvr/part_plasmabarreldish_s.png"
+	texture f2rough "models/vdvr/part_plasmabarreldish_r.png"
+	texture f2metal "models/vdvr/part_plasmabarreldish_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmabarreldish.png"
+	texture F2AT "models/vdvr/look/part_plasmabarreldish_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b4f4dd71e3b11bd394bc 663420fcbbb1b206cd31
+material texture "models/vdvr/look/part_plasmafront.png"
+{
+	normal "models/vdvr/part_plasmafront_n.png"
+	specular "models/vdvr/part_plasmafront_s.png"
+	texture f2rough "models/vdvr/part_plasmafront_r.png"
+	texture f2metal "models/vdvr/part_plasmafront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmafront.png"
+	texture F2AT "models/vdvr/look/part_plasmafront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 54049c0f27e919dbc49d 59d350b85975a296253e
+material texture "models/vdvr/look/part_plasmamagpack.png"
+{
+	normal "models/vdvr/part_plasmamagpack_n.png"
+	specular "models/vdvr/part_plasmamagpack_s.png"
+	texture f2rough "models/vdvr/part_plasmamagpack_r.png"
+	texture f2metal "models/vdvr/part_plasmamagpack_m.png"
+	brightmap "models/vdvr/part_plasmamagpack_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmamagpack.png"
+	texture F2AT "models/vdvr/look/part_plasmamagpack_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 1ce4486193680db997d0 53737f07bbfd1fdd900b
+material texture "models/vdvr/look/part_plasmastock.png"
+{
+	normal "models/vdvr/part_plasmastock_n.png"
+	specular "models/vdvr/part_plasmastock_s.png"
+	texture f2rough "models/vdvr/part_plasmastock_r.png"
+	texture f2metal "models/vdvr/part_plasmastock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmastock.png"
+	texture F2AT "models/vdvr/look/part_plasmastock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at a2c14d55208b44d1e400 f637ff9c0d7428318096
+material texture "models/vdvr/look/part_plasmastockfit.png"
+{
+	normal "models/vdvr/part_plasmastockfit_n.png"
+	specular "models/vdvr/part_plasmastockfit_s.png"
+	texture f2rough "models/vdvr/part_plasmastockfit_r.png"
+	texture f2metal "models/vdvr/part_plasmastockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_plasmastockfit.png"
+	texture F2AT "models/vdvr/look/part_plasmastockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 29db12e46afa8d051ba8 b66a4d467ca23e19f20c
+material texture "models/vdvr/look/part_rocketbarrel.png"
+{
+	normal "models/vdvr/part_rocketbarrel_n.png"
+	specular "models/vdvr/part_rocketbarrel_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrel_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketbarrel.png"
+	texture F2AT "models/vdvr/look/part_rocketbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 87835cb0af17dd2170b0 e32328f07345e855737e
+material texture "models/vdvr/look/part_rocketbarrelfit.png"
+{
+	normal "models/vdvr/part_rocketbarrelfit_n.png"
+	specular "models/vdvr/part_rocketbarrelfit_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrelfit_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrelfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketbarrelfit.png"
+	texture F2AT "models/vdvr/look/part_rocketbarrelfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at eafd954cdbbdedf45c80 74cc79257326aa6e1b5a
+material texture "models/vdvr/look/part_rocketbarrelmaw.png"
+{
+	normal "models/vdvr/part_rocketbarrelmaw_n.png"
+	specular "models/vdvr/part_rocketbarrelmaw_s.png"
+	texture f2rough "models/vdvr/part_rocketbarrelmaw_r.png"
+	texture f2metal "models/vdvr/part_rocketbarrelmaw_m.png"
+	brightmap "models/vdvr/part_rocketbarrelmaw_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketbarrelmaw.png"
+	texture F2AT "models/vdvr/look/part_rocketbarrelmaw_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 5b1f807a7c6382f62f1b 99d16b097957fa6c9a45
+material texture "models/vdvr/look/part_rocketfront.png"
+{
+	normal "models/vdvr/part_rocketfront_n.png"
+	specular "models/vdvr/part_rocketfront_s.png"
+	texture f2rough "models/vdvr/part_rocketfront_r.png"
+	texture f2metal "models/vdvr/part_rocketfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketfront.png"
+	texture F2AT "models/vdvr/look/part_rocketfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 87b7e50758ef536a6c0d f0f317a28f13d75e6fdf
+material texture "models/vdvr/look/part_rocketfrontfit.png"
+{
+	normal "models/vdvr/part_rocketfrontfit_n.png"
+	specular "models/vdvr/part_rocketfrontfit_s.png"
+	texture f2rough "models/vdvr/part_rocketfrontfit_r.png"
+	texture f2metal "models/vdvr/part_rocketfrontfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketfrontfit.png"
+	texture F2AT "models/vdvr/look/part_rocketfrontfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at c01bc3b054e56f908a28 5de4b9ac8cb88bbff8a3
+material texture "models/vdvr/look/part_rocketstock.png"
+{
+	normal "models/vdvr/part_rocketstock_n.png"
+	specular "models/vdvr/part_rocketstock_s.png"
+	texture f2rough "models/vdvr/part_rocketstock_r.png"
+	texture f2metal "models/vdvr/part_rocketstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketstock.png"
+	texture F2AT "models/vdvr/look/part_rocketstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 619ff666cc1ad4ed5455 3e0ba83ae2d365366b15
+material texture "models/vdvr/look/part_rocketstockfit.png"
+{
+	normal "models/vdvr/part_rocketstockfit_n.png"
+	specular "models/vdvr/part_rocketstockfit_s.png"
+	texture f2rough "models/vdvr/part_rocketstockfit_r.png"
+	texture f2metal "models/vdvr/part_rocketstockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketstockfit.png"
+	texture F2AT "models/vdvr/look/part_rocketstockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 7f7e25a9c82049964da8 dd597a728e9a3fbcebb9
+material texture "models/vdvr/look/part_rocketstockquiver.png"
+{
+	normal "models/vdvr/part_rocketstockquiver_n.png"
+	specular "models/vdvr/part_rocketstockquiver_s.png"
+	texture f2rough "models/vdvr/part_rocketstockquiver_r.png"
+	texture f2metal "models/vdvr/part_rocketstockquiver_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_rocketstockquiver.png"
+	texture F2AT "models/vdvr/look/part_rocketstockquiver_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 65efce081c9ff90dcf42 f9821ffabb4bfb81c16a
+material texture "models/vdvr/look/part_sawbarrel.png"
+{
+	normal "models/vdvr/part_sawbarrel_n.png"
+	specular "models/vdvr/part_sawbarrel_s.png"
+	texture f2rough "models/vdvr/part_sawbarrel_r.png"
+	texture f2metal "models/vdvr/part_sawbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_sawbarrel.png"
+	texture F2AT "models/vdvr/look/part_sawbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 701ffe14748190fb62f1 7d6f7fd3d9381903c4b5
+material texture "models/vdvr/look/part_sawbarrelhell.png"
+{
+	normal "models/vdvr/part_sawbarrelhell_n.png"
+	specular "models/vdvr/part_sawbarrelhell_s.png"
+	texture f2rough "models/vdvr/part_sawbarrelhell_r.png"
+	texture f2metal "models/vdvr/part_sawbarrelhell_m.png"
+	brightmap "models/vdvr/part_sawbarrelhell_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_sawbarrelhell.png"
+	texture F2AT "models/vdvr/look/part_sawbarrelhell_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at fa2eae0b6640548faaf0 230817809bdec1f539f7
+material texture "models/vdvr/look/part_sawfront.png"
+{
+	normal "models/vdvr/part_sawfront_n.png"
+	specular "models/vdvr/part_sawfront_s.png"
+	texture f2rough "models/vdvr/part_sawfront_r.png"
+	texture f2metal "models/vdvr/part_sawfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_sawfront.png"
+	texture F2AT "models/vdvr/look/part_sawfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 9c017fd6b277c0f00159 f4bbebd8d16a366621a4
+material texture "models/vdvr/look/part_sawfronthorns.png"
+{
+	normal "models/vdvr/part_sawfronthorns_n.png"
+	specular "models/vdvr/part_sawfronthorns_s.png"
+	texture f2rough "models/vdvr/part_sawfronthorns_r.png"
+	texture f2metal "models/vdvr/part_sawfronthorns_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_sawfronthorns.png"
+	texture F2AT "models/vdvr/look/part_sawfronthorns_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 6221a43b04ca0b0c6434 457b7580387cbda1d17a
+material texture "models/vdvr/look/part_sawstock.png"
+{
+	normal "models/vdvr/part_sawstock_n.png"
+	specular "models/vdvr/part_sawstock_s.png"
+	texture f2rough "models/vdvr/part_sawstock_r.png"
+	texture f2metal "models/vdvr/part_sawstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_sawstock.png"
+	texture F2AT "models/vdvr/look/part_sawstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 0b683612fea103b2639d 0e48fbeb8b9d54332d3f
+material texture "models/vdvr/look/part_shotgunbarrel.png"
+{
+	normal "models/vdvr/part_shotgunbarrel_n.png"
+	specular "models/vdvr/part_shotgunbarrel_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarrel_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunbarrel.png"
+	texture F2AT "models/vdvr/look/part_shotgunbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b4950e15f166a6f00ada d3ee4aa5486bf863d8f4
+material texture "models/vdvr/look/part_shotgunbarrelfit.png"
+{
+	normal "models/vdvr/part_shotgunbarrelfit_n.png"
+	specular "models/vdvr/part_shotgunbarrelfit_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarrelfit_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarrelfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunbarrelfit.png"
+	texture F2AT "models/vdvr/look/part_shotgunbarrelfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at c1d27c3a363391103869 b34028f228b172ee8fc1
+material texture "models/vdvr/look/part_shotgunbarreltrench.png"
+{
+	normal "models/vdvr/part_shotgunbarreltrench_n.png"
+	specular "models/vdvr/part_shotgunbarreltrench_s.png"
+	texture f2rough "models/vdvr/part_shotgunbarreltrench_r.png"
+	texture f2metal "models/vdvr/part_shotgunbarreltrench_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunbarreltrench.png"
+	texture F2AT "models/vdvr/look/part_shotgunbarreltrench_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b0186d5ff433f848f7bd b9b36f05fbf52ccc76b8
+material texture "models/vdvr/look/part_shotgunfront.png"
+{
+	normal "models/vdvr/part_shotgunfront_n.png"
+	specular "models/vdvr/part_shotgunfront_s.png"
+	texture f2rough "models/vdvr/part_shotgunfront_r.png"
+	texture f2metal "models/vdvr/part_shotgunfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunfront.png"
+	texture F2AT "models/vdvr/look/part_shotgunfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 6dfec7f04a81e2bcba14 b616ff70203b330ea5e3
+material texture "models/vdvr/look/part_shotgunstock.png"
+{
+	normal "models/vdvr/part_shotgunstock_n.png"
+	specular "models/vdvr/part_shotgunstock_s.png"
+	texture f2rough "models/vdvr/part_shotgunstock_r.png"
+	texture f2metal "models/vdvr/part_shotgunstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunstock.png"
+	texture F2AT "models/vdvr/look/part_shotgunstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at a77c540e31854ee5c694 4ec975c1710fef340efc
+material texture "models/vdvr/look/part_shotgunstockfit.png"
+{
+	normal "models/vdvr/part_shotgunstockfit_n.png"
+	specular "models/vdvr/part_shotgunstockfit_s.png"
+	texture f2rough "models/vdvr/part_shotgunstockfit_r.png"
+	texture f2metal "models/vdvr/part_shotgunstockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunstockfit.png"
+	texture F2AT "models/vdvr/look/part_shotgunstockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 1cb758b4a0f3e4f63d21 521e1a25a0475c9ebd9d
+material texture "models/vdvr/look/part_shotgunstocksawn.png"
+{
+	normal "models/vdvr/part_shotgunstocksawn_n.png"
+	specular "models/vdvr/part_shotgunstocksawn_s.png"
+	texture f2rough "models/vdvr/part_shotgunstocksawn_r.png"
+	texture f2metal "models/vdvr/part_shotgunstocksawn_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_shotgunstocksawn.png"
+	texture F2AT "models/vdvr/look/part_shotgunstocksawn_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at f5aa7c1783b81e9457ff d70da28b7ce320535c35
+material texture "models/vdvr/look/part_superbarrel.png"
+{
+	normal "models/vdvr/part_superbarrel_n.png"
+	specular "models/vdvr/part_superbarrel_s.png"
+	texture f2rough "models/vdvr/part_superbarrel_r.png"
+	texture f2metal "models/vdvr/part_superbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superbarrel.png"
+	texture F2AT "models/vdvr/look/part_superbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at ca7af359fae1b625ddba 1f1ab9ed489e445f22d4
+material texture "models/vdvr/look/part_superbarrelshort.png"
+{
+	normal "models/vdvr/part_superbarrelshort_n.png"
+	specular "models/vdvr/part_superbarrelshort_s.png"
+	texture f2rough "models/vdvr/part_superbarrelshort_r.png"
+	texture f2metal "models/vdvr/part_superbarrelshort_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superbarrelshort.png"
+	texture F2AT "models/vdvr/look/part_superbarrelshort_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 4780967fd649d41fa9bd 4a724649b4efbdbc99f8
+material texture "models/vdvr/look/part_superfront.png"
+{
+	normal "models/vdvr/part_superfront_n.png"
+	specular "models/vdvr/part_superfront_s.png"
+	texture f2rough "models/vdvr/part_superfront_r.png"
+	texture f2metal "models/vdvr/part_superfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superfront.png"
+	texture F2AT "models/vdvr/look/part_superfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 6d44e96808a49c944f8e 1b3e76223f28f2634d6a
+material texture "models/vdvr/look/part_superstock.png"
+{
+	normal "models/vdvr/part_superstock_n.png"
+	specular "models/vdvr/part_superstock_s.png"
+	texture f2rough "models/vdvr/part_superstock_r.png"
+	texture f2metal "models/vdvr/part_superstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superstock.png"
+	texture F2AT "models/vdvr/look/part_superstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 2f0dfa3478805753e476 e4b6d20794ea3b5c6109
+material texture "models/vdvr/look/part_superstockfit.png"
+{
+	normal "models/vdvr/part_superstockfit_n.png"
+	specular "models/vdvr/part_superstockfit_s.png"
+	texture f2rough "models/vdvr/part_superstockfit_r.png"
+	texture f2metal "models/vdvr/part_superstockfit_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superstockfit.png"
+	texture F2AT "models/vdvr/look/part_superstockfit_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 7114692146ebff73c009 1c196deeb38ee0ba4edc
+material texture "models/vdvr/look/part_superstockround.png"
+{
+	normal "models/vdvr/part_superstockround_n.png"
+	specular "models/vdvr/part_superstockround_s.png"
+	texture f2rough "models/vdvr/part_superstockround_r.png"
+	texture f2metal "models/vdvr/part_superstockround_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_superstockround.png"
+	texture F2AT "models/vdvr/look/part_superstockround_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 11e488e659ac034f7ea9 7e900d31e5b636095c35
+material texture "models/vdvr/look/part_suppressor.png"
+{
+	normal "models/vdvr/part_suppressor_n.png"
+	specular "models/vdvr/part_suppressor_s.png"
+	texture f2rough "models/vdvr/part_suppressor_r.png"
+	texture f2metal "models/vdvr/part_suppressor_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_suppressor.png"
+	texture F2AT "models/vdvr/look/part_suppressor_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at d8444fe7e1a9bb30a924 a4876172240634f77563
+material texture "models/vdvr/look/part_uacpistolbarrel.png"
+{
+	normal "models/vdvr/part_uacpistolbarrel_n.png"
+	specular "models/vdvr/part_uacpistolbarrel_s.png"
+	texture f2rough "models/vdvr/part_uacpistolbarrel_r.png"
+	texture f2metal "models/vdvr/part_uacpistolbarrel_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolbarrel.png"
+	texture F2AT "models/vdvr/look/part_uacpistolbarrel_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 606568d682156ab7216a ed4b336f48a8955b8284
+material texture "models/vdvr/look/part_uacpistolbarrelhorns.png"
+{
+	normal "models/vdvr/part_uacpistolbarrelhorns_n.png"
+	specular "models/vdvr/part_uacpistolbarrelhorns_s.png"
+	texture f2rough "models/vdvr/part_uacpistolbarrelhorns_r.png"
+	texture f2metal "models/vdvr/part_uacpistolbarrelhorns_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolbarrelhorns.png"
+	texture F2AT "models/vdvr/look/part_uacpistolbarrelhorns_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 4878f228b6f5dab4d602 24205ce8695c2d1f5806
+material texture "models/vdvr/look/part_uacpistolfront.png"
+{
+	normal "models/vdvr/part_uacpistolfront_n.png"
+	specular "models/vdvr/part_uacpistolfront_s.png"
+	texture f2rough "models/vdvr/part_uacpistolfront_r.png"
+	texture f2metal "models/vdvr/part_uacpistolfront_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolfront.png"
+	texture F2AT "models/vdvr/look/part_uacpistolfront_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at fd6ba435230f2d5bf944 d418fbf2b570639718ca
+material texture "models/vdvr/look/part_uacpistolsight.png"
+{
+	normal "models/vdvr/part_uacpistolsight_n.png"
+	specular "models/vdvr/part_uacpistolsight_s.png"
+	texture f2rough "models/vdvr/part_uacpistolsight_r.png"
+	texture f2metal "models/vdvr/part_uacpistolsight_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolsight.png"
+	texture F2AT "models/vdvr/look/part_uacpistolsight_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 8b1c48e2fb550449f3ce 85a648a0f550b1997e36
+material texture "models/vdvr/look/part_uacpistolsighthorns.png"
+{
+	normal "models/vdvr/part_uacpistolsighthorns_n.png"
+	specular "models/vdvr/part_uacpistolsighthorns_s.png"
+	texture f2rough "models/vdvr/part_uacpistolsighthorns_r.png"
+	texture f2metal "models/vdvr/part_uacpistolsighthorns_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolsighthorns.png"
+	texture F2AT "models/vdvr/look/part_uacpistolsighthorns_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 81cfc0eb47d699936c38 4e0c3c7c6326a9b6b322
+material texture "models/vdvr/look/part_uacpistolstock.png"
+{
+	normal "models/vdvr/part_uacpistolstock_n.png"
+	specular "models/vdvr/part_uacpistolstock_s.png"
+	texture f2rough "models/vdvr/part_uacpistolstock_r.png"
+	texture f2metal "models/vdvr/part_uacpistolstock_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/part_uacpistolstock.png"
+	texture F2AT "models/vdvr/look/part_uacpistolstock_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at ffe0c790732b54d5c3d1 edacf46bcc05041d0507
+material texture "models/vdvr/look/pistol.png"
+{
+	normal "models/vdvr/pistol_n.png"
+	specular "models/vdvr/pistol_s.png"
+	texture f2rough "models/vdvr/pistol_r.png"
+	texture f2metal "models/vdvr/pistol_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/pistol.png"
+	texture F2AT "models/vdvr/look/pistol_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at b42b43f61e13c03cc1be 0d51ef8e50a5e1512cf1
+material texture "models/vdvr/look/plasma.png"
+{
+	normal "models/vdvr/plasma_n.png"
+	specular "models/vdvr/plasma_s.png"
+	texture f2rough "models/vdvr/plasma_r.png"
+	texture f2metal "models/vdvr/plasma_m.png"
+	brightmap "models/vdvr/plasma_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine_flow.fp"
+	texture F2SKIN "models/vdvr/plasma.png"
+	texture F2AT "models/vdvr/look/plasma_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 75be88038141f7401270 a4fecaf05da2e3a61b26
+material texture "models/vdvr/look/rocket.png"
+{
+	normal "models/vdvr/rocket_n.png"
+	specular "models/vdvr/rocket_s.png"
+	texture f2rough "models/vdvr/rocket_r.png"
+	texture f2metal "models/vdvr/rocket_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/rocket.png"
+	texture F2AT "models/vdvr/look/rocket_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at d582b90acf743ce6d207 8c0caf55b81f989d8b7d
+material texture "models/vdvr/look/saw.png"
+{
+	normal "models/vdvr/saw_n.png"
+	specular "models/vdvr/saw_s.png"
+	texture f2rough "models/vdvr/saw_r.png"
+	texture f2metal "models/vdvr/saw_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/saw.png"
+	texture F2AT "models/vdvr/look/saw_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 34d561bbb1bd7a33b94a b75c9a107ef7451ecd36
+material texture "models/vdvr/look/shotgun.png"
+{
+	normal "models/vdvr/shotgun_n.png"
+	specular "models/vdvr/shotgun_s.png"
+	texture f2rough "models/vdvr/shotgun_r.png"
+	texture f2metal "models/vdvr/shotgun_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/shotgun.png"
+	texture F2AT "models/vdvr/look/shotgun_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 1638821692b919d9e528 64bd373de64b5556b63c
+material texture "models/vdvr/look/super.png"
+{
+	normal "models/vdvr/super_n.png"
+	specular "models/vdvr/super_s.png"
+	texture f2rough "models/vdvr/super_r.png"
+	texture f2metal "models/vdvr/super_m.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine.fp"
+	texture F2SKIN "models/vdvr/super.png"
+	texture F2AT "models/vdvr/look/super_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}
+
+// at 4c4597d4052f2947d55b e3394e03a82fa5913cfa
+material texture "models/vdvr/look/uacpistol.png"
+{
+	normal "models/vdvr/uacpistol_n.png"
+	specular "models/vdvr/uacpistol_s.png"
+	texture f2rough "models/vdvr/uacpistol_r.png"
+	texture f2metal "models/vdvr/uacpistol_m.png"
+	brightmap "models/vdvr/uacpistol_g.png"
+	glossiness 28
+	specularlevel 1.0
+	shader "shaders/f2/look_shine_crawl.fp"
+	texture F2SKIN "models/vdvr/uacpistol.png"
+	texture F2AT "models/vdvr/look/uacpistol_at.png"
+	texture F2NOISE "models/vdvr/look/noise.png"
+}

@@ -1,0 +1,705 @@
+OptionValue "VDVR_Bul"
+{
+	0, "DakkaDoom"
+	1, "Glow"
+}
+OptionValue "VDVR_TSpread"
+{
+	1, "Off"
+	0, "On"
+}
+OptionValue "VDVR_TChange"
+{
+	1, "Gun To Your Face"
+	2, "The Key Only"
+	0, "Always On"
+}
+OptionValue "VDVR_Fit7_Bfg"
+{
+	46, "BFG Cage"
+	47, "BFG Organ"
+}
+OptionValue "VDVR_Fit8_Bfg"
+{
+	33, "Chaingun Bar"
+	38, "Rocket Launcher Front Grip"
+	48, "BFG Front Grip"
+}
+OptionValue "VDVR_Fit4_Bfg"
+{
+	24, "Shotgun Stock"
+	25, "Shotgun Sawn Off"
+	29, "Super Shotgun Stock"
+	30, "Super Shotgun Round Stub"
+	49, "BFG Folding Arms"
+	50, "BFG Flasks"
+}
+OptionValue "VDVR_Fit1_Bfg"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit3_Bfg"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Bfg"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit6_Bfg"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Chaingun"
+{
+	31, "Six Barrels"
+	32, "Three Thick Ones"
+}
+OptionValue "VDVR_Fit8_Chaingun"
+{
+	33, "Bar"
+	38, "Rocket Launcher Front Grip"
+	48, "BFG Front Grip"
+}
+OptionValue "VDVR_Fit4_Chaingun"
+{
+	24, "Shotgun Stock"
+	25, "Shotgun Sawn Off"
+	29, "Super Shotgun Stock"
+	30, "Super Shotgun Round Stub"
+	34, "Back Plate"
+}
+OptionValue "VDVR_Fit1_Chaingun"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit0_Chaingun"
+{
+	0, "Nothing"
+	56, "Rifle Suppressor"
+}
+OptionValue "VDVR_Fit3_Chaingun"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Chaingun"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit5_Chaingun"
+{
+	0, "Nothing"
+	35, "Belt Crate"
+}
+OptionValue "VDVR_Fit6_Chaingun"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit8_Fist"
+{
+	1, "Knuckles Thorns"
+	2, "Knuckles Sledge"
+	3, "Knuckles Prongs"
+}
+OptionValue "VDVR_Fit7_Pistol"
+{
+	9, "92FS Barrel"
+	10, "92FS Compensator"
+	15, "Barrel"
+	16, "Horns"
+}
+OptionValue "VDVR_Fit8_Pistol"
+{
+	11, "92FS Rail"
+	17, "Rail"
+}
+OptionValue "VDVR_Fit4_Pistol"
+{
+	12, "92FS Heel"
+	18, "Heel"
+}
+OptionValue "VDVR_Fit1_Pistol"
+{
+	13, "92FS Sight"
+	19, "Sight"
+	20, "Horned Sight"
+	53, "Dot"
+}
+OptionValue "VDVR_Fit0_Pistol"
+{
+	0, "Nothing"
+	57, "Suppressor"
+}
+OptionValue "VDVR_Fit5_Pistol"
+{
+	0, "Nothing"
+	14, "92FS Long Magazine"
+}
+OptionValue "VDVR_Fit6_Pistol"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Plasma"
+{
+	41, "Head"
+	42, "Dish"
+}
+OptionValue "VDVR_Fit4_Plasma"
+{
+	24, "Shotgun Stock"
+	25, "Shotgun Sawn Off"
+	29, "Super Shotgun Stock"
+	30, "Super Shotgun Round Stub"
+	44, "Cover"
+}
+OptionValue "VDVR_Fit1_Plasma"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit0_Plasma"
+{
+	0, "Nothing"
+	56, "Rifle Suppressor"
+}
+OptionValue "VDVR_Fit3_Plasma"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Plasma"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit5_Plasma"
+{
+	0, "Nothing"
+	45, "Big Pack"
+}
+OptionValue "VDVR_Fit6_Plasma"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Rocket"
+{
+	21, "Shotgun Barrel"
+	22, "Shotgun Trench Barrel"
+	26, "Super Shotgun Barrels"
+	27, "Super Shotgun Short Barrels"
+	36, "Tube"
+	37, "Maw"
+	41, "Plasma Rifle Head"
+	42, "Plasma Rifle Dish"
+}
+OptionValue "VDVR_Fit8_Rocket"
+{
+	33, "Chaingun Bar"
+	38, "Front Grip"
+	48, "BFG Front Grip"
+}
+OptionValue "VDVR_Fit4_Rocket"
+{
+	24, "Shotgun Stock"
+	25, "Shotgun Sawn Off"
+	29, "Super Shotgun Stock"
+	30, "Super Shotgun Round Stub"
+	39, "Back Band"
+	40, "Two More Rockets"
+}
+OptionValue "VDVR_Fit1_Rocket"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit3_Rocket"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Rocket"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit6_Rocket"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Saw"
+{
+	4, "Bar"
+	5, "Split Bar"
+}
+OptionValue "VDVR_Fit8_Saw"
+{
+	6, "Hoop"
+	7, "Horns"
+}
+OptionValue "VDVR_Fit3_Saw"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit6_Saw"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Shotgun"
+{
+	21, "Barrel"
+	22, "Trench Barrel"
+	26, "Super Shotgun Barrels"
+	27, "Super Shotgun Short Barrels"
+}
+OptionValue "VDVR_Fit4_Shotgun"
+{
+	24, "Stock"
+	25, "Sawn Off"
+	29, "Super Shotgun Stock"
+	30, "Super Shotgun Round Stub"
+}
+OptionValue "VDVR_Fit1_Shotgun"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit0_Shotgun"
+{
+	0, "Nothing"
+	56, "Rifle Suppressor"
+}
+OptionValue "VDVR_Fit3_Shotgun"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Shotgun"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit6_Shotgun"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_Super"
+{
+	26, "Barrels"
+	27, "Short Barrels"
+}
+OptionValue "VDVR_Fit4_Super"
+{
+	24, "Shotgun Stock"
+	25, "Shotgun Sawn Off"
+	29, "Stock"
+	30, "Round Stub"
+}
+OptionValue "VDVR_Fit1_Super"
+{
+	0, "Nothing"
+	51, "Holographic Sight"
+	52, "Open Red Dot"
+}
+OptionValue "VDVR_Fit0_Super"
+{
+	0, "Nothing"
+	56, "Rifle Suppressor"
+}
+OptionValue "VDVR_Fit3_Super"
+{
+	0, "Nothing"
+	54, "Laser Box"
+}
+OptionValue "VDVR_Fit2_Super"
+{
+	0, "Nothing"
+	55, "Foregrip"
+	58, "Storm Lantern"
+}
+OptionValue "VDVR_Fit6_Super"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Fit7_UacPistol"
+{
+	9, "92FS Barrel"
+	10, "92FS Compensator"
+	15, "Barrel"
+	16, "Horns"
+}
+OptionValue "VDVR_Fit8_UacPistol"
+{
+	11, "92FS Rail"
+	17, "Rail"
+}
+OptionValue "VDVR_Fit4_UacPistol"
+{
+	12, "92FS Heel"
+	18, "Heel"
+}
+OptionValue "VDVR_Fit1_UacPistol"
+{
+	13, "92FS Sight"
+	19, "Sight"
+	20, "Horned Sight"
+	53, "Dot"
+}
+OptionValue "VDVR_Fit0_UacPistol"
+{
+	0, "Nothing"
+	57, "Suppressor"
+}
+OptionValue "VDVR_Fit5_UacPistol"
+{
+	0, "Nothing"
+	14, "92FS Long Magazine"
+}
+OptionValue "VDVR_Fit6_UacPistol"
+{
+	0, "Nothing"
+	59, "Bone Dice"
+}
+OptionValue "VDVR_Steady"
+{
+	0, "Off"
+	1, "Light"
+	2, "Medium"
+	3, "Heavy"
+	4, "My Own"
+}
+OptionValue "VDVR_OnsDepth"
+{
+	0, "Simple"
+	1, "Full"
+}
+OptionValue "VDVR_Mpartsby"
+{
+	0, "Broken Start"
+	1, "Bosses Only"
+}
+OptionValue "VDVR_Mammofont"
+{
+	0, "RSQ"
+	1, "Ermac"
+	2, "Clean"
+}
+OptionValue "VDVR_Mammoshow"
+{
+	0, "Off"
+	1, "Mixed"
+	3, "Number-in-Gun"
+	4, "Screen"
+	5, "Side Counter"
+	6, "Light Bar"
+	7, "Number-on-Line"
+	8, "Wide-Arc"
+}
+AddOptionMenu "OptionsMenu"
+{
+	VDVR_Link "Vanilla Doom VR in Sections", "VDVR_Menu"
+}
+OptionValue "VDVR_MReload"
+{
+	0, "On"
+	1, "Off"
+}
+OptionValue "VDVR_MGesture"
+{
+	1, "On"
+	0, "Off"
+}
+OptionValue "VDVR_MGrab"
+{
+	0, "Off-Hand Trigger"
+	1, "Off-Hand Grip"
+	2, "Use"
+}
+OptionValue "VDVR_MPouch"
+{
+	0, "Anywhere"
+	1, "Lower"
+}
+OptionValue "VDVR_MShells"
+{
+	1, "1"
+	2, "2"
+	3, "3"
+	4, "4"
+}
+OptionValue "VDVR_MKeepammo"
+{
+	0, "Off"
+	1, "On"
+}
+OptionValue "VDVR_MRate"
+{
+	0, "Off"
+	1, "On"
+}
+OptionValue "VDVR_MBallistics"
+{
+	0, "Stock"
+	1, "Low"
+	2, "Max"
+}
+OptionMenu "VDVR_Menu"
+{
+	Class "VDVR_TipMenu"
+	Title "VANILLA DOOM VR  0.99.5"
+	VDVR_PartsNow "Parts On This Gun", "VDVR_Parts"
+	Submenu "I.N. World Ammo(tm!!)", "VDVR_AmmoPage"
+	StaticText " "
+	StaticText "Reloading", 1
+	Option "VR Reloading", "vdvr_reload", "VDVR_MReload"
+	Option "Reload Gestures", "vdvr_gesture", "VDVR_MGesture"
+	Option "Grab Ammo With", "vdvr_grab", "VDVR_MGrab"
+	Option "Magazine From", "vdvr_pouch", "VDVR_MPouch"
+	Option "Magazines Keep Ammo", "vdvr_keepammo", "VDVR_MKeepammo"
+	Option "Shells Per Insert", "vdvr_shells", "VDVR_MShells"
+	StaticText " "
+	StaticText "Combat", 1
+	Option "Unlocked Fire Rates", "vdvr_rate", "VDVR_MRate"
+	Option "Steadier Aim", "vdvr_spread", "VDVR_TSpread"
+	Option "Extra Spare Ammo", "vdvr_spares", "OnOff"
+	Option "True Bullets", "vdvr_bullets", "OnOff"
+	Option "Bullet Look", "vdvr_bullet_look", "VDVR_Bul"
+	Option "Enemy True Bullets", "vdvr_foe_bullets", "OnOff"
+	Option "Ballistics", "vdvr_ballistics", "VDVR_MBallistics"
+	Option "Instant Switch", "vdvr_switch", "OnOff"
+	StaticText " "
+	StaticText "Weapons", 1
+	Option "Two-Hand Pistol Grip", "vdvr_cup", "OnOff"
+	Option "Stock To Shoulder", "vdvr_shoulder", "OnOff"
+	Option "Hanging Accents", "vdvr_accents", "OnOff"
+	StaticText " "
+	StaticText "Attachments", 1
+	Option "Weapon Attachments", "vdvr_parts_by", "VDVR_Mpartsby"
+	StaticText " "
+	StaticText "Casings", 1
+	Option "Casing Models", "vdvr_casings", "OnOff"
+	StaticText " "
+	Submenu "Dual Wield Options", "VDVR_Dual"
+	Submenu "Which Guns VR Reload", "VDVR_Guns"
+	Submenu "Gun Effects", "VDVR_Looks"
+	Submenu "Test and Debug", "VDVR_Debug"
+}
+OptionMenu "VDVR_Debug"
+{
+	Class "VDVR_TipMenu"
+	Title "TEST AND DEBUG"
+	StaticText "Reloading", 1
+	Slider "Reload Assist", "vdvr_assist", 0.5, 3, 0.1, 1
+	Slider "Point Down Angle", "vdvr_down", 40, 85, 1, 0
+	StaticText " "
+	StaticText "Hands", 1
+	Option "Hand Smoothing", "vdvr_steady", "VDVR_Steady"
+	Slider "My Own Smoothing", "vdvr_steady_own", 0, 10, 0.5, 1
+	Slider "Gun Weight", "vdvr_weight", 0, 2, 0.1, 1
+	Option "Ready Pose", "vdvr_ready", "OnOff"
+	Option "Finger Poses", "vdvr_fingers", "OnOff"
+	StaticText " "
+	StaticText "Bullets", 1
+	Slider "True Bullet Speed", "vdvr_bullet_speed", 20, 900, 10, 0
+	Slider "Enemy Bullet Speed", "vdvr_foe_speed", 20, 300, 10, 0
+	StaticText " "
+	StaticText "Casings", 1
+	Slider "Casing Size", "vdvr_casing_size", 0.5, 2.5, 0.1, 1
+	StaticText " "
+	StaticText "Debug", 1
+	Control "Attachment Wheel Key", "netevent vdvr_parts"
+	Option "Show Capture Zones", "vdvr_zones", "OnOff"
+	Option "Print Reload Steps", "vdvr_steps", "OnOff"
+	Option "Material Shaders", "gl_customshader", "OnOff"
+}
+OptionMenu "VDVR_AmmoPage"
+{
+	Class "VDVR_TipMenu"
+	Title "I.N. WORLD AMMO(TM!!)"
+	Option "I.N. World Ammo(tm!!)", "vdvr_ammo_show", "VDVR_Mammoshow"
+	Option "IN Font", "vdvr_ammo_font", "VDVR_Mammofont"
+	ColorPicker "IN Color", "vdvr_ammo_color"
+	Option "IN Living Color", "vdvr_ammo_warn", "OnOff"
+	Option "Lively Display", "vdvr_ammo_breathe", "OnOff"
+}
+OptionMenu "VDVR_Guns"
+{
+	Class "VDVR_TipMenu"
+	Title "WHICH GUNS VR RELOAD"
+	Option "Pistol", "vdvr_rl_pistol", "OnOff"
+	Option "Shotgun", "vdvr_rl_shotgun", "OnOff"
+	Option "Super Shotgun", "vdvr_rl_super", "OnOff"
+	Option "Chaingun", "vdvr_rl_chaingun", "OnOff"
+	Option "Rocket Launcher", "vdvr_rl_rocket", "OnOff"
+	Option "Plasma Rifle", "vdvr_rl_plasma", "OnOff"
+	Option "BFG 9000", "vdvr_rl_bfg", "OnOff"
+}
+OptionMenu "VDVR_Dual"
+{
+	Class "VDVR_TipMenu"
+	Title "DUAL WIELD OPTIONS"
+	Option "Pistol", "vdvr_dual_pistol", "OnOff"
+	Option "Shotgun", "vdvr_dual_shotgun", "OnOff"
+	Option "Super Shotgun", "vdvr_dual_super", "OnOff"
+	Option "Chaingun", "vdvr_dual_chaingun", "OnOff"
+	Option "Rocket Launcher", "vdvr_dual_rocket", "OnOff"
+	Option "Plasma Rifle", "vdvr_dual_plasma", "OnOff"
+	Option "BFG 9000", "vdvr_dual_bfg", "OnOff"
+	Option "Chainsaw", "vdvr_dual_saw", "OnOff"
+}
+OptionMenu "VDVR_Looks"
+{
+	Class "VDVR_TipMenu"
+	Title "GUN EFFECTS"
+	Option "Low Ammo", "vdvr_look_ammo", "OnOff"
+	Option "Empty", "vdvr_look_empty", "OnOff"
+	Option "Headshot", "vdvr_look_head", "OnOff"
+	Option "Level Up", "vdvr_look_level", "OnOff"
+	Option "Extra Life", "vdvr_look_life", "OnOff"
+	Option "Legendary Colors", "vdvr_look_legend", "OnOff"
+	Option "Elements", "vdvr_look_element", "OnOff"
+}
+OptionMenu "VDVR_Parts_Bfg"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: BFG 9000"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Bfg"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Bfg"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Bfg"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Bfg"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Bfg"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Bfg"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Bfg"
+}
+OptionMenu "VDVR_Parts_Chaingun"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: CHAINGUN"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Chaingun"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Chaingun"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Chaingun"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Chaingun"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_Chaingun"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Chaingun"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Chaingun"
+	Option "Magazine", "vdvr_fit5", "VDVR_Fit5_Chaingun"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Chaingun"
+}
+OptionMenu "VDVR_Parts_Fist"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: FISTS"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Fist"
+}
+OptionMenu "VDVR_Parts_Pistol"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: PISTOL"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Pistol"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Pistol"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Pistol"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Pistol"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_Pistol"
+	Option "Magazine", "vdvr_fit5", "VDVR_Fit5_Pistol"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Pistol"
+}
+OptionMenu "VDVR_Parts_Plasma"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: PLASMA RIFLE"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Plasma"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Plasma"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Plasma"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_Plasma"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Plasma"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Plasma"
+	Option "Magazine", "vdvr_fit5", "VDVR_Fit5_Plasma"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Plasma"
+}
+OptionMenu "VDVR_Parts_Rocket"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: ROCKET LAUNCHER"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Rocket"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Rocket"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Rocket"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Rocket"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Rocket"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Rocket"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Rocket"
+}
+OptionMenu "VDVR_Parts_Saw"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: CHAINSAW"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Saw"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_Saw"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Saw"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Saw"
+}
+OptionMenu "VDVR_Parts_Shotgun"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: SHOTGUN"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Shotgun"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Shotgun"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Shotgun"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_Shotgun"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Shotgun"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Shotgun"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Shotgun"
+}
+OptionMenu "VDVR_Parts_Super"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: SUPER SHOTGUN"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_Super"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_Super"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_Super"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_Super"
+	Option "Under the Barrel", "vdvr_fit3", "VDVR_Fit3_Super"
+	Option "Side", "vdvr_fit2", "VDVR_Fit2_Super"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_Super"
+}
+OptionMenu "VDVR_Parts_UacPistol"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS: PISTOL"
+	Option "Barrel", "vdvr_fit7", "VDVR_Fit7_UacPistol"
+	Option "Front End", "vdvr_fit8", "VDVR_Fit8_UacPistol"
+	Option "Stock", "vdvr_fit4", "VDVR_Fit4_UacPistol"
+	Option "Sight", "vdvr_fit1", "VDVR_Fit1_UacPistol"
+	Option "Muzzle", "vdvr_fit0", "VDVR_Fit0_UacPistol"
+	Option "Magazine", "vdvr_fit5", "VDVR_Fit5_UacPistol"
+	Option "Charm", "vdvr_fit6", "VDVR_Fit6_UacPistol"
+}
+OptionMenu "VDVR_Parts"
+{
+	Class "VDVR_TipMenu"
+	Title "PARTS ON THIS GUN"
+	StaticText "Take a gun in your hand first."
+}

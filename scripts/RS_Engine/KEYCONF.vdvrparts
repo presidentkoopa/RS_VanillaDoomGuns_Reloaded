@@ -1,0 +1,2 @@
+addkeysection "Vanilla Doom Vr In Sections" vdvr_partkeys
+addmenukey "Change Parts" "netevent vdvr_parts"

@@ -1,0 +1,947 @@
+HardwareShader "models/vdvr/part_fistfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_fistfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_fistfrontsledge_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_fistfrontsledge_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_fistfrontvolts_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_fistfrontvolts_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_sawbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_sawbarrelhell_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawbarrelhell_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_sawfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_sawfronthorns_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawfronthorns_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_sawstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_pistolbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_pistolbarrelcomp_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolbarrelcomp_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_pistolfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_pistolstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_pistolsight_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolsight_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_pistolmaglong_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolmaglong_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_uacpistolbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_uacpistolbarrelhorns_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolbarrelhorns_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_uacpistolstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_uacpistolsight_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolsight_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_uacpistolsighthorns_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_uacpistolsighthorns_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_shotgunbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_shotgunbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_shotgunbarreltrench_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_shotgunbarreltrench_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_shotgunfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_shotgunfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_shotgunstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_shotgunstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_shotgunstocksawn_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_shotgunstocksawn_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_superbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_superbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_superbarrelshort_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_superbarrelshort_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_superfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_superfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_superstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_superstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_superstockround_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_superstockround_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_chaingunbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_chaingunbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_chaingunbarrelthree_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_chaingunbarrelthree_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_chaingunfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_chaingunfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_chaingunstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_chaingunstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_chaingunmagcrate_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_chaingunmagcrate_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_rocketbarrelmaw_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketbarrelmaw_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_rocketfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_rocketstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_rocketstockquiver_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_rocketstockquiver_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_plasmabarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_plasmabarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_plasmabarreldish_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_plasmabarreldish_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+HardwareShader "models/vdvr/part_plasmafront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_plasmafront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_plasmastock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_plasmastock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_plasmamagpack_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_plasmamagpack_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgbarrel_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgbarrel_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_bfgbarrelorgan_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgbarrelorgan_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+HardwareShader "models/vdvr/part_bfgfront_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgfront_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_bfgstock_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgstock_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_bfgstockflasks_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_bfgstockflasks_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_holo_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_holo_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_reddot_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_reddot_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistoldot_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistoldot_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_laserbox_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_laserbox_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_foregrip_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_foregrip_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_suppressor_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_suppressor_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolsuppressor_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_pistolsuppressor_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_benchunderlantern_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_benchunderlantern_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}
+
+
+
+
+
+
+
+
+
+
+
+HardwareShader "models/vdvr/part_benchcharmdice_glow.png"
+{
+	Shader "shaders/f2/glow.fp"
+	Speed 1.0
+}
+
+HardwareShader "models/vdvr/part_benchcharmdice_ghost.png"
+{
+	Shader "shaders/f2/ghost.fp"
+	Speed 1.0
+}

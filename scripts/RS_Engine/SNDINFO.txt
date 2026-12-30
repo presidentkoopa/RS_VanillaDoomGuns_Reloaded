@@ -1,0 +1,402 @@
+$alias vdvr/fist/hit *fist
+vdvr/fist/clang0 "sounds/fist_clang0.ogg"
+vdvr/fist/clang1 "sounds/fist_clang1.ogg"
+vdvr/fist/clang2 "sounds/fist_clang2.ogg"
+$random vdvr/fist/clang { vdvr/fist/clang0 vdvr/fist/clang1 vdvr/fist/clang2 }
+$alias vdvr/saw/up weapons/sawup
+$alias vdvr/saw/idle weapons/sawidle
+$alias vdvr/saw/full weapons/sawfull
+vdvr/saw/rack "sounds/saw_rack0.ogg"
+$alias vdvr/pistol/fire weapons/pistol
+$alias vdvr/pistol/up misc/w_pkup
+vdvr/doom1/shut "sounds/doom1_shut.ogg"
+$alias vdvr/pistol/magin_1 vdvr/doom1/shut
+$alias vdvr/pistol/magin weapons/sshotc
+vdvr/doom1/load "sounds/doom1_load.ogg"
+$alias vdvr/pistol/magup_1 vdvr/doom1/load
+$alias vdvr/pistol/magup weapons/sshotl
+vdvr/doom1/open "sounds/doom1_open.ogg"
+$alias vdvr/pistol/magout_1 vdvr/doom1/open
+$alias vdvr/pistol/magout weapons/sshoto
+vdvr/pistol/magslap "sounds/pistol_magslap0.ogg"
+vdvr/pistol/magdrop "sounds/pistol_magdrop0.ogg"
+$alias vdvr/pistol/rack_1 vdvr/doom1/open
+$alias vdvr/pistol/rack weapons/sshoto
+$alias vdvr/pistol/close_1 vdvr/doom1/shut
+$alias vdvr/pistol/close weapons/sshotc
+$alias vdvr/pistol/case vdvr/fx/case_small
+vdvr/pistol/twirl "sounds/pistol_twirl0.ogg"
+vdvr/pistol/catch "sounds/pistol_catch0.ogg"
+vdvr/pistol/safe "sounds/pistol_safe0.ogg"
+vdvr/pistol/blow "sounds/pistol_blow0.ogg"
+$alias vdvr/shotgun/fire weapons/shotgf
+$alias vdvr/shotgun/up misc/w_pkup
+$alias vdvr/shotgun/magin_1 vdvr/doom1/shut
+$alias vdvr/shotgun/magin weapons/sshotc
+$alias vdvr/shotgun/magup_1 vdvr/doom1/load
+$alias vdvr/shotgun/magup weapons/sshotl
+$alias vdvr/shotgun/rack_1 vdvr/doom1/open
+$alias vdvr/shotgun/rack weapons/sshoto
+$alias vdvr/shotgun/close_1 vdvr/doom1/shut
+$alias vdvr/shotgun/close weapons/sshotc
+$alias vdvr/shotgun/case vdvr/fx/case_shell
+vdvr/shotgun/blow "sounds/shotgun_blow0.ogg"
+$alias vdvr/super/fire_1 weapons/shotgf
+$alias vdvr/super/fire weapons/sshotf
+$alias vdvr/super/up misc/w_pkup
+$alias vdvr/super/magin_1 vdvr/doom1/shut
+$alias vdvr/super/magin weapons/sshotc
+$alias vdvr/super/magup_1 vdvr/doom1/load
+$alias vdvr/super/magup weapons/sshotl
+$alias vdvr/super/rack_1 vdvr/doom1/open
+$alias vdvr/super/rack weapons/sshoto
+$alias vdvr/super/close_1 vdvr/doom1/shut
+$alias vdvr/super/close weapons/sshotc
+$alias vdvr/super/case vdvr/fx/case_shell
+vdvr/super/blow "sounds/super_blow0.ogg"
+$alias vdvr/chaingun/fire weapons/chngun
+$alias vdvr/chaingun/up misc/w_pkup
+$alias vdvr/chaingun/magin_1 vdvr/doom1/shut
+$alias vdvr/chaingun/magin weapons/sshotc
+$alias vdvr/chaingun/magup_1 vdvr/doom1/load
+$alias vdvr/chaingun/magup weapons/sshotl
+$alias vdvr/chaingun/magout_1 vdvr/doom1/open
+$alias vdvr/chaingun/magout weapons/sshoto
+vdvr/chaingun/magslap "sounds/chaingun_magslap0.ogg"
+vdvr/chaingun/magdrop0 "sounds/chaingun_magdrop0.ogg"
+vdvr/chaingun/magdrop1 "sounds/chaingun_magdrop1.ogg"
+$random vdvr/chaingun/magdrop { vdvr/chaingun/magdrop0 vdvr/chaingun/magdrop1 }
+$alias vdvr/chaingun/case vdvr/fx/case_medium
+vdvr/chaingun/tick "sounds/chaingun_tick0.ogg"
+$limit vdvr/chaingun/tick 5
+vdvr/chaingun/blow "sounds/chaingun_blow0.ogg"
+$alias vdvr/rocket/up misc/w_pkup
+$alias vdvr/rocket/magin_1 vdvr/doom1/shut
+$alias vdvr/rocket/magin weapons/sshotc
+$alias vdvr/rocket/magup_1 vdvr/doom1/load
+$alias vdvr/rocket/magup weapons/sshotl
+vdvr/rocket/clang0 "sounds/rocket_clang0.ogg"
+vdvr/rocket/clang1 "sounds/rocket_clang1.ogg"
+vdvr/rocket/clang2 "sounds/rocket_clang2.ogg"
+$random vdvr/rocket/clang { vdvr/rocket/clang0 vdvr/rocket/clang1 vdvr/rocket/clang2 }
+$alias vdvr/plasma/up misc/w_pkup
+$alias vdvr/plasma/magin_1 vdvr/doom1/shut
+$alias vdvr/plasma/magin weapons/sshotc
+$alias vdvr/plasma/magup_1 vdvr/doom1/load
+$alias vdvr/plasma/magup weapons/sshotl
+$alias vdvr/plasma/magout_1 vdvr/doom1/open
+$alias vdvr/plasma/magout weapons/sshoto
+vdvr/plasma/magslap "sounds/plasma_magslap0.ogg"
+vdvr/plasma/magdrop0 "sounds/plasma_magdrop0.ogg"
+vdvr/plasma/magdrop1 "sounds/plasma_magdrop1.ogg"
+$random vdvr/plasma/magdrop { vdvr/plasma/magdrop0 vdvr/plasma/magdrop1 }
+vdvr/plasma/tick "sounds/plasma_tick0.ogg"
+$limit vdvr/plasma/tick 5
+$alias vdvr/bfg/fire weapons/bfgf
+$alias vdvr/bfg/up misc/w_pkup
+$alias vdvr/bfg/magout_1 vdvr/doom1/open
+$alias vdvr/bfg/magout weapons/sshoto
+vdvr/bfg/tick "sounds/bfg_tick0.ogg"
+$limit vdvr/bfg/tick 5
+vdvr/bfg/clang0 "sounds/bfg_clang0.ogg"
+vdvr/bfg/clang1 "sounds/bfg_clang1.ogg"
+vdvr/bfg/clang2 "sounds/bfg_clang2.ogg"
+$random vdvr/bfg/clang { vdvr/bfg/clang0 vdvr/bfg/clang1 vdvr/bfg/clang2 }
+$alias vdvr/uacpistol/fire weapons/pistol
+$alias vdvr/uacpistol/up misc/w_pkup
+$alias vdvr/uacpistol/magin_1 vdvr/doom1/shut
+$alias vdvr/uacpistol/magin weapons/sshotc
+$alias vdvr/uacpistol/magup_1 vdvr/doom1/load
+$alias vdvr/uacpistol/magup weapons/sshotl
+$alias vdvr/uacpistol/magout_1 vdvr/doom1/open
+$alias vdvr/uacpistol/magout weapons/sshoto
+vdvr/uacpistol/magslap "sounds/uacpistol_magslap0.ogg"
+vdvr/uacpistol/magdrop "sounds/uacpistol_magdrop0.ogg"
+$alias vdvr/uacpistol/rack_1 vdvr/doom1/open
+$alias vdvr/uacpistol/rack weapons/sshoto
+$alias vdvr/uacpistol/close_1 vdvr/doom1/shut
+$alias vdvr/uacpistol/close weapons/sshotc
+$alias vdvr/uacpistol/case vdvr/fx/case_small
+vdvr/uacpistol/twirl "sounds/uacpistol_twirl0.ogg"
+vdvr/uacpistol/catch "sounds/uacpistol_catch0.ogg"
+vdvr/uacpistol/safe "sounds/uacpistol_safe0.ogg"
+vdvr/uacpistol/blow "sounds/uacpistol_blow0.ogg"
+vdvr/parts/on "sounds/parts_on_0.ogg"
+vdvr/parts/off "sounds/parts_off_0.ogg"
+vdvr/parts/screw_on "sounds/parts_screw_on_0.ogg"
+vdvr/parts/screw_off "sounds/parts_screw_off_0.ogg"
+vdvr/parts/quiet_0 "sounds/parts_quiet_0.ogg"
+vdvr/parts/quiet_1 "sounds/parts_quiet_1.ogg"
+vdvr/parts/quiet_2 "sounds/parts_quiet_2.ogg"
+vdvr/parts/quiet_3 "sounds/parts_quiet_3.ogg"
+vdvr/parts/quiet_4 "sounds/parts_quiet_4.ogg"
+$random vdvr/parts/quiet { vdvr/parts/quiet_0 vdvr/parts/quiet_1 vdvr/parts/quiet_2 vdvr/parts/quiet_3 vdvr/parts/quiet_4 }
+vdvr/parts/launch "sounds/parts_launch_0.ogg"
+vdvr/parts/stab_0 "sounds/parts_stab_0.ogg"
+vdvr/parts/stab_1 "sounds/parts_stab_1.ogg"
+$random vdvr/parts/stab { vdvr/parts/stab_0 vdvr/parts/stab_1 }
+vdvr/parts/dry "sounds/parts_dry_0.wav"
+vdvr/uacpistol/x/fire0 "sounds/fx/uacpistol_fire_0.ogg"
+vdvr/uacpistol/x/fire1 "sounds/fx/uacpistol_fire_1.ogg"
+vdvr/uacpistol/x/fire2 "sounds/fx/uacpistol_fire_2.ogg"
+vdvr/uacpistol/x/fire3 "sounds/fx/uacpistol_fire_3.ogg"
+$random vdvr/uacpistol/x/fire { vdvr/uacpistol/x/fire0 vdvr/uacpistol/x/fire1 vdvr/uacpistol/x/fire2 vdvr/uacpistol/x/fire3 }
+$limit vdvr/uacpistol/x/fire 0
+$pitchset vdvr/uacpistol/x/fire 0.97 1.03
+vdvr/pistol/x/fire0 "sounds/fx/pistol_fire_0.ogg"
+vdvr/pistol/x/fire1 "sounds/fx/pistol_fire_1.ogg"
+vdvr/pistol/x/fire2 "sounds/fx/pistol_fire_2.ogg"
+$random vdvr/pistol/x/fire { vdvr/pistol/x/fire0 vdvr/pistol/x/fire1 vdvr/pistol/x/fire2 }
+$limit vdvr/pistol/x/fire 0
+$pitchset vdvr/pistol/x/fire 0.97 1.03
+vdvr/shotgun/x/fire0 "sounds/fx/shotgun_fire_0.ogg"
+vdvr/shotgun/x/fire1 "sounds/fx/shotgun_fire_1.ogg"
+vdvr/shotgun/x/fire2 "sounds/fx/shotgun_fire_2.ogg"
+vdvr/shotgun/x/fire3 "sounds/fx/shotgun_fire_3.ogg"
+$random vdvr/shotgun/x/fire { vdvr/shotgun/x/fire0 vdvr/shotgun/x/fire1 vdvr/shotgun/x/fire2 vdvr/shotgun/x/fire3 }
+$limit vdvr/shotgun/x/fire 0
+$pitchset vdvr/shotgun/x/fire 0.97 1.03
+vdvr/super/x/fire0 "sounds/fx/super_fire_0.ogg"
+vdvr/super/x/fire1 "sounds/fx/super_fire_1.ogg"
+vdvr/super/x/fire2 "sounds/fx/super_fire_2.ogg"
+$random vdvr/super/x/fire { vdvr/super/x/fire0 vdvr/super/x/fire1 vdvr/super/x/fire2 }
+$limit vdvr/super/x/fire 0
+$pitchset vdvr/super/x/fire 0.97 1.03
+vdvr/chaingun/x/fire0 "sounds/fx/chaingun_fire_0.ogg"
+vdvr/chaingun/x/fire1 "sounds/fx/chaingun_fire_1.ogg"
+vdvr/chaingun/x/fire2 "sounds/fx/chaingun_fire_2.ogg"
+$random vdvr/chaingun/x/fire { vdvr/chaingun/x/fire0 vdvr/chaingun/x/fire1 vdvr/chaingun/x/fire2 }
+$limit vdvr/chaingun/x/fire 0
+$pitchset vdvr/chaingun/x/fire 0.97 1.03
+vdvr/rocket/x/fire0 "sounds/fx/rocket_fire_0.ogg"
+vdvr/rocket/x/fire1 "sounds/fx/rocket_fire_1.ogg"
+vdvr/rocket/x/fire2 "sounds/fx/rocket_fire_2.ogg"
+vdvr/rocket/x/fire3 "sounds/fx/rocket_fire_3.ogg"
+$random vdvr/rocket/x/fire { vdvr/rocket/x/fire0 vdvr/rocket/x/fire1 vdvr/rocket/x/fire2 vdvr/rocket/x/fire3 }
+$limit vdvr/rocket/x/fire 0
+$pitchset vdvr/rocket/x/fire 0.97 1.03
+vdvr/bfg/x/fire0 "sounds/fx/bfg_fire_0.ogg"
+vdvr/bfg/x/fire1 "sounds/fx/bfg_fire_1.ogg"
+vdvr/bfg/x/fire2 "sounds/fx/bfg_fire_2.ogg"
+$random vdvr/bfg/x/fire { vdvr/bfg/x/fire0 vdvr/bfg/x/fire1 vdvr/bfg/x/fire2 }
+$limit vdvr/bfg/x/fire 0
+$pitchset vdvr/bfg/x/fire 0.97 1.03
+vdvr/plasma/x/fire0 "sounds/fx/plasma_fire_0.ogg"
+vdvr/plasma/x/fire1 "sounds/fx/plasma_fire_1.ogg"
+vdvr/plasma/x/fire2 "sounds/fx/plasma_fire_2.ogg"
+$random vdvr/plasma/x/fire { vdvr/plasma/x/fire0 vdvr/plasma/x/fire1 vdvr/plasma/x/fire2 }
+$limit vdvr/plasma/x/fire 0
+$pitchset vdvr/plasma/x/fire 0.97 1.03
+vdvr/fx/boom0 "sounds/fx/boom_0.ogg"
+vdvr/fx/boom1 "sounds/fx/boom_1.ogg"
+vdvr/fx/boom2 "sounds/fx/boom_2.ogg"
+$random vdvr/fx/boom { vdvr/fx/boom0 vdvr/fx/boom1 vdvr/fx/boom2 }
+vdvr/fx/roll0 "sounds/fx/roll_0.ogg"
+vdvr/fx/roll1 "sounds/fx/roll_1.ogg"
+vdvr/fx/roll2 "sounds/fx/roll_2.ogg"
+$random vdvr/fx/roll { vdvr/fx/roll0 vdvr/fx/roll1 vdvr/fx/roll2 }
+vdvr/fx/plasma/hit0 "sounds/fx/plasma_hit_0.ogg"
+vdvr/fx/plasma/hit1 "sounds/fx/plasma_hit_1.ogg"
+vdvr/fx/plasma/hit2 "sounds/fx/plasma_hit_2.ogg"
+vdvr/fx/plasma/hit3 "sounds/fx/plasma_hit_3.ogg"
+$random vdvr/fx/plasma/hit { vdvr/fx/plasma/hit0 vdvr/fx/plasma/hit1 vdvr/fx/plasma/hit2 vdvr/fx/plasma/hit3 }
+vdvr/fx/bfg/boom0 "sounds/fx/bfg_boom_0.ogg"
+vdvr/fx/bfg/boom1 "sounds/fx/bfg_boom_1.ogg"
+$random vdvr/fx/bfg/boom { vdvr/fx/bfg/boom0 vdvr/fx/bfg/boom1 }
+vdvr/pistol/x/magout "sounds/fx/pistol_magout_0.ogg"
+vdvr/pistol/x/magin "sounds/fx/pistol_magin_0.ogg"
+vdvr/pistol/x/rack "sounds/fx/pistol_rack_0.ogg"
+vdvr/pistol/x/close "sounds/fx/pistol_close_0.ogg"
+vdvr/pistol/x/magup "sounds/fx/pistol_magup_0.ogg"
+vdvr/pistol/x/up "sounds/fx/pistol_up_0.ogg"
+vdvr/uacpistol/x/magout "sounds/fx/uacpistol_magout_0.ogg"
+vdvr/uacpistol/x/magin "sounds/fx/uacpistol_magin_0.ogg"
+vdvr/uacpistol/x/rack "sounds/fx/uacpistol_rack_0.ogg"
+vdvr/uacpistol/x/close "sounds/fx/uacpistol_close_0.ogg"
+vdvr/chaingun/x/magout "sounds/fx/chaingun_magout_0.ogg"
+vdvr/chaingun/x/magin "sounds/fx/chaingun_magin_0.ogg"
+vdvr/chaingun/x/spinup "sounds/fx/chaingun_spinup_0.ogg"
+vdvr/chaingun/x/spindown "sounds/fx/chaingun_spindown_0.ogg"
+vdvr/shotgun/x/magin0 "sounds/fx/shotgun_magin_0.ogg"
+vdvr/shotgun/x/magin1 "sounds/fx/shotgun_magin_1.ogg"
+vdvr/shotgun/x/magin2 "sounds/fx/shotgun_magin_2.ogg"
+vdvr/shotgun/x/magin3 "sounds/fx/shotgun_magin_3.ogg"
+$random vdvr/shotgun/x/magin { vdvr/shotgun/x/magin0 vdvr/shotgun/x/magin1 vdvr/shotgun/x/magin2 vdvr/shotgun/x/magin3 }
+vdvr/super/x/magin "sounds/fx/super_magin_0.ogg"
+vdvr/super/x/rack "sounds/fx/super_rack_0.ogg"
+vdvr/super/x/close "sounds/fx/super_close_0.ogg"
+vdvr/plasma/x/magout "sounds/fx/plasma_magout_0.ogg"
+vdvr/plasma/x/magin "sounds/fx/plasma_magin_0.ogg"
+vdvr/rocket/x/magin "sounds/fx/rocket_magin_0.ogg"
+vdvr/uacpistol/x/magup "sounds/fx/uacpistol_magup_0.ogg"
+vdvr/shotgun/x/magup "sounds/fx/shotgun_magup_0.ogg"
+vdvr/chaingun/x/magup "sounds/fx/chaingun_magup_0.ogg"
+vdvr/plasma/x/magup "sounds/fx/plasma_magup_0.ogg"
+vdvr/rocket/x/magup "sounds/fx/rocket_magup_0.ogg"
+vdvr/bfg/x/magout "sounds/fx/bfg_magout_0.ogg"
+vdvr/bfg/x/magup "sounds/fx/bfg_magup_0.ogg"
+vdvr/bfg/x/magin "sounds/fx/bfg_magin_0.ogg"
+vdvr/uacpistol/x/up "sounds/fx/uacpistol_up_0.ogg"
+vdvr/shotgun/x/up "sounds/fx/shotgun_up_0.ogg"
+vdvr/super/x/up "sounds/fx/super_up_0.ogg"
+vdvr/chaingun/x/up "sounds/fx/chaingun_up_0.ogg"
+vdvr/rocket/x/up "sounds/fx/rocket_up_0.ogg"
+vdvr/plasma/x/up "sounds/fx/plasma_up_0.ogg"
+vdvr/bfg/x/up "sounds/fx/bfg_up_0.ogg"
+vdvr/uacpistol/x/dry "sounds/fx/uacpistol_dry_0.ogg"
+vdvr/pistol/x/dry "sounds/fx/pistol_dry_0.ogg"
+vdvr/shotgun/x/dry "sounds/fx/shotgun_dry_0.ogg"
+vdvr/super/x/dry "sounds/fx/super_dry_0.ogg"
+vdvr/chaingun/x/dry "sounds/fx/chaingun_dry_0.ogg"
+vdvr/rocket/x/dry "sounds/fx/rocket_dry_0.ogg"
+vdvr/plasma/x/dry "sounds/fx/plasma_dry_0.ogg"
+vdvr/bfg/x/dry "sounds/fx/bfg_dry_0.ogg"
+vdvr/fx/hit/stone0 "sounds/fx/hit_stone_0.ogg"
+vdvr/fx/hit/stone1 "sounds/fx/hit_stone_1.ogg"
+vdvr/fx/hit/stone2 "sounds/fx/hit_stone_2.ogg"
+vdvr/fx/hit/stone3 "sounds/fx/hit_stone_3.ogg"
+vdvr/fx/hit/stone4 "sounds/fx/hit_stone_4.ogg"
+vdvr/fx/hit/stone5 "sounds/fx/hit_stone_5.ogg"
+vdvr/fx/hit/stone6 "sounds/fx/hit_stone_6.ogg"
+vdvr/fx/hit/stone7 "sounds/fx/hit_stone_7.ogg"
+vdvr/fx/hit/stone8 "sounds/fx/hit_stone_8.ogg"
+vdvr/fx/hit/stone9 "sounds/fx/hit_stone_9.ogg"
+vdvr/fx/hit/stone10 "sounds/fx/hit_stone_10.ogg"
+$random vdvr/fx/hit/stone { vdvr/fx/hit/stone0 vdvr/fx/hit/stone1 vdvr/fx/hit/stone2 vdvr/fx/hit/stone3 vdvr/fx/hit/stone4 vdvr/fx/hit/stone5 vdvr/fx/hit/stone6 vdvr/fx/hit/stone7 vdvr/fx/hit/stone8 vdvr/fx/hit/stone9 vdvr/fx/hit/stone10 }
+$limit vdvr/fx/hit/stone 6
+$pitchset vdvr/fx/hit/stone 0.92 1.08
+vdvr/fx/hit/metal0 "sounds/fx/hit_metal_0.ogg"
+vdvr/fx/hit/metal1 "sounds/fx/hit_metal_1.ogg"
+vdvr/fx/hit/metal2 "sounds/fx/hit_metal_2.ogg"
+vdvr/fx/hit/metal3 "sounds/fx/hit_metal_3.ogg"
+vdvr/fx/hit/metal4 "sounds/fx/hit_metal_4.ogg"
+vdvr/fx/hit/metal5 "sounds/fx/hit_metal_5.ogg"
+vdvr/fx/hit/metal6 "sounds/fx/hit_metal_6.ogg"
+vdvr/fx/hit/metal7 "sounds/fx/hit_metal_7.ogg"
+vdvr/fx/hit/metal8 "sounds/fx/hit_metal_8.ogg"
+vdvr/fx/hit/metal9 "sounds/fx/hit_metal_9.ogg"
+vdvr/fx/hit/metal10 "sounds/fx/hit_metal_10.ogg"
+vdvr/fx/hit/metal11 "sounds/fx/hit_metal_11.ogg"
+$random vdvr/fx/hit/metal { vdvr/fx/hit/metal0 vdvr/fx/hit/metal1 vdvr/fx/hit/metal2 vdvr/fx/hit/metal3 vdvr/fx/hit/metal4 vdvr/fx/hit/metal5 vdvr/fx/hit/metal6 vdvr/fx/hit/metal7 vdvr/fx/hit/metal8 vdvr/fx/hit/metal9 vdvr/fx/hit/metal10 vdvr/fx/hit/metal11 }
+$limit vdvr/fx/hit/metal 6
+$pitchset vdvr/fx/hit/metal 0.92 1.08
+vdvr/fx/hit/wood0 "sounds/fx/hit_wood_0.ogg"
+vdvr/fx/hit/wood1 "sounds/fx/hit_wood_1.ogg"
+vdvr/fx/hit/wood2 "sounds/fx/hit_wood_2.ogg"
+vdvr/fx/hit/wood3 "sounds/fx/hit_wood_3.ogg"
+vdvr/fx/hit/wood4 "sounds/fx/hit_wood_4.ogg"
+vdvr/fx/hit/wood5 "sounds/fx/hit_wood_5.ogg"
+$random vdvr/fx/hit/wood { vdvr/fx/hit/wood0 vdvr/fx/hit/wood1 vdvr/fx/hit/wood2 vdvr/fx/hit/wood3 vdvr/fx/hit/wood4 vdvr/fx/hit/wood5 }
+$limit vdvr/fx/hit/wood 6
+$pitchset vdvr/fx/hit/wood 0.92 1.08
+vdvr/fx/hit/electric0 "sounds/fx/hit_electric_0.ogg"
+vdvr/fx/hit/electric1 "sounds/fx/hit_electric_1.ogg"
+vdvr/fx/hit/electric2 "sounds/fx/hit_electric_2.ogg"
+vdvr/fx/hit/electric3 "sounds/fx/hit_electric_3.ogg"
+vdvr/fx/hit/electric4 "sounds/fx/hit_electric_4.ogg"
+$random vdvr/fx/hit/electric { vdvr/fx/hit/electric0 vdvr/fx/hit/electric1 vdvr/fx/hit/electric2 vdvr/fx/hit/electric3 vdvr/fx/hit/electric4 }
+$limit vdvr/fx/hit/electric 6
+$pitchset vdvr/fx/hit/electric 0.92 1.08
+vdvr/fx/hit/glass0 "sounds/fx/hit_glass_0.ogg"
+vdvr/fx/hit/glass1 "sounds/fx/hit_glass_1.ogg"
+vdvr/fx/hit/glass2 "sounds/fx/hit_glass_2.ogg"
+$random vdvr/fx/hit/glass { vdvr/fx/hit/glass0 vdvr/fx/hit/glass1 vdvr/fx/hit/glass2 }
+$limit vdvr/fx/hit/glass 6
+$pitchset vdvr/fx/hit/glass 0.92 1.08
+vdvr/fx/whine0 "sounds/fx/whine_0.ogg"
+vdvr/fx/whine1 "sounds/fx/whine_1.ogg"
+vdvr/fx/whine2 "sounds/fx/whine_2.ogg"
+vdvr/fx/whine3 "sounds/fx/whine_3.ogg"
+vdvr/fx/whine4 "sounds/fx/whine_4.ogg"
+vdvr/fx/whine5 "sounds/fx/whine_5.ogg"
+vdvr/fx/whine6 "sounds/fx/whine_6.ogg"
+vdvr/fx/whine7 "sounds/fx/whine_7.ogg"
+vdvr/fx/whine8 "sounds/fx/whine_8.ogg"
+vdvr/fx/whine9 "sounds/fx/whine_9.ogg"
+vdvr/fx/whine10 "sounds/fx/whine_10.ogg"
+vdvr/fx/whine11 "sounds/fx/whine_11.ogg"
+vdvr/fx/whine12 "sounds/fx/whine_12.ogg"
+vdvr/fx/whine13 "sounds/fx/whine_13.ogg"
+vdvr/fx/whine14 "sounds/fx/whine_14.ogg"
+vdvr/fx/whine15 "sounds/fx/whine_15.ogg"
+$random vdvr/fx/whine { vdvr/fx/whine0 vdvr/fx/whine1 vdvr/fx/whine2 vdvr/fx/whine3 vdvr/fx/whine4 vdvr/fx/whine5 vdvr/fx/whine6 vdvr/fx/whine7 vdvr/fx/whine8 vdvr/fx/whine9 vdvr/fx/whine10 vdvr/fx/whine11 vdvr/fx/whine12 vdvr/fx/whine13 vdvr/fx/whine14 vdvr/fx/whine15 }
+$limit vdvr/fx/whine 6
+$pitchset vdvr/fx/whine 0.92 1.08
+vdvr/fx/tail/pistol_int0 "sounds/fx/tail_pistol_int_0.ogg"
+vdvr/fx/tail/pistol_int1 "sounds/fx/tail_pistol_int_1.ogg"
+vdvr/fx/tail/pistol_int2 "sounds/fx/tail_pistol_int_2.ogg"
+$random vdvr/fx/tail/pistol_int { vdvr/fx/tail/pistol_int0 vdvr/fx/tail/pistol_int1 vdvr/fx/tail/pistol_int2 }
+vdvr/fx/tail/pistol_ext0 "sounds/fx/tail_pistol_ext_0.ogg"
+vdvr/fx/tail/pistol_ext1 "sounds/fx/tail_pistol_ext_1.ogg"
+vdvr/fx/tail/pistol_ext2 "sounds/fx/tail_pistol_ext_2.ogg"
+$random vdvr/fx/tail/pistol_ext { vdvr/fx/tail/pistol_ext0 vdvr/fx/tail/pistol_ext1 vdvr/fx/tail/pistol_ext2 }
+vdvr/fx/tail/shotgun_int0 "sounds/fx/tail_shotgun_int_0.ogg"
+vdvr/fx/tail/shotgun_int1 "sounds/fx/tail_shotgun_int_1.ogg"
+vdvr/fx/tail/shotgun_int2 "sounds/fx/tail_shotgun_int_2.ogg"
+$random vdvr/fx/tail/shotgun_int { vdvr/fx/tail/shotgun_int0 vdvr/fx/tail/shotgun_int1 vdvr/fx/tail/shotgun_int2 }
+vdvr/fx/tail/shotgun_ext0 "sounds/fx/tail_shotgun_ext_0.ogg"
+vdvr/fx/tail/shotgun_ext1 "sounds/fx/tail_shotgun_ext_1.ogg"
+vdvr/fx/tail/shotgun_ext2 "sounds/fx/tail_shotgun_ext_2.ogg"
+$random vdvr/fx/tail/shotgun_ext { vdvr/fx/tail/shotgun_ext0 vdvr/fx/tail/shotgun_ext1 vdvr/fx/tail/shotgun_ext2 }
+vdvr/fx/tail/super_int0 "sounds/fx/tail_super_int_0.ogg"
+vdvr/fx/tail/super_int1 "sounds/fx/tail_super_int_1.ogg"
+vdvr/fx/tail/super_int2 "sounds/fx/tail_super_int_2.ogg"
+$random vdvr/fx/tail/super_int { vdvr/fx/tail/super_int0 vdvr/fx/tail/super_int1 vdvr/fx/tail/super_int2 }
+vdvr/fx/tail/super_ext0 "sounds/fx/tail_super_ext_0.ogg"
+vdvr/fx/tail/super_ext1 "sounds/fx/tail_super_ext_1.ogg"
+vdvr/fx/tail/super_ext2 "sounds/fx/tail_super_ext_2.ogg"
+$random vdvr/fx/tail/super_ext { vdvr/fx/tail/super_ext0 vdvr/fx/tail/super_ext1 vdvr/fx/tail/super_ext2 }
+vdvr/fx/tail/chaingun_int0 "sounds/fx/tail_chaingun_int_0.ogg"
+vdvr/fx/tail/chaingun_int1 "sounds/fx/tail_chaingun_int_1.ogg"
+vdvr/fx/tail/chaingun_int2 "sounds/fx/tail_chaingun_int_2.ogg"
+$random vdvr/fx/tail/chaingun_int { vdvr/fx/tail/chaingun_int0 vdvr/fx/tail/chaingun_int1 vdvr/fx/tail/chaingun_int2 }
+vdvr/fx/tail/chaingun_ext0 "sounds/fx/tail_chaingun_ext_0.ogg"
+vdvr/fx/tail/chaingun_ext1 "sounds/fx/tail_chaingun_ext_1.ogg"
+vdvr/fx/tail/chaingun_ext2 "sounds/fx/tail_chaingun_ext_2.ogg"
+$random vdvr/fx/tail/chaingun_ext { vdvr/fx/tail/chaingun_ext0 vdvr/fx/tail/chaingun_ext1 vdvr/fx/tail/chaingun_ext2 }
+vdvr/fx/tail/rocket_int0 "sounds/fx/tail_rocket_int_0.ogg"
+vdvr/fx/tail/rocket_int1 "sounds/fx/tail_rocket_int_1.ogg"
+vdvr/fx/tail/rocket_int2 "sounds/fx/tail_rocket_int_2.ogg"
+$random vdvr/fx/tail/rocket_int { vdvr/fx/tail/rocket_int0 vdvr/fx/tail/rocket_int1 vdvr/fx/tail/rocket_int2 }
+vdvr/fx/tail/rocket_ext0 "sounds/fx/tail_rocket_ext_0.ogg"
+vdvr/fx/tail/rocket_ext1 "sounds/fx/tail_rocket_ext_1.ogg"
+vdvr/fx/tail/rocket_ext2 "sounds/fx/tail_rocket_ext_2.ogg"
+$random vdvr/fx/tail/rocket_ext { vdvr/fx/tail/rocket_ext0 vdvr/fx/tail/rocket_ext1 vdvr/fx/tail/rocket_ext2 }
+vdvr/fx/case_small0 "sounds/fx/case_small_0.ogg"
+vdvr/fx/case_small1 "sounds/fx/case_small_1.ogg"
+vdvr/fx/case_small2 "sounds/fx/case_small_2.ogg"
+vdvr/fx/case_small3 "sounds/fx/case_small_3.ogg"
+vdvr/fx/case_small4 "sounds/fx/case_small_4.ogg"
+vdvr/fx/case_small5 "sounds/fx/case_small_5.ogg"
+vdvr/fx/case_small6 "sounds/fx/case_small_6.ogg"
+vdvr/fx/case_small7 "sounds/fx/case_small_7.ogg"
+vdvr/fx/case_small8 "sounds/fx/case_small_8.ogg"
+$random vdvr/fx/case_small { vdvr/fx/case_small0 vdvr/fx/case_small1 vdvr/fx/case_small2 vdvr/fx/case_small3 vdvr/fx/case_small4 vdvr/fx/case_small5 vdvr/fx/case_small6 vdvr/fx/case_small7 vdvr/fx/case_small8 }
+$limit vdvr/fx/case_small 6
+$pitchset vdvr/fx/case_small 0.92 1.08
+vdvr/fx/case_medium0 "sounds/fx/case_medium_0.ogg"
+vdvr/fx/case_medium1 "sounds/fx/case_medium_1.ogg"
+vdvr/fx/case_medium2 "sounds/fx/case_medium_2.ogg"
+vdvr/fx/case_medium3 "sounds/fx/case_medium_3.ogg"
+vdvr/fx/case_medium4 "sounds/fx/case_medium_4.ogg"
+vdvr/fx/case_medium5 "sounds/fx/case_medium_5.ogg"
+vdvr/fx/case_medium6 "sounds/fx/case_medium_6.ogg"
+vdvr/fx/case_medium7 "sounds/fx/case_medium_7.ogg"
+vdvr/fx/case_medium8 "sounds/fx/case_medium_8.ogg"
+$random vdvr/fx/case_medium { vdvr/fx/case_medium0 vdvr/fx/case_medium1 vdvr/fx/case_medium2 vdvr/fx/case_medium3 vdvr/fx/case_medium4 vdvr/fx/case_medium5 vdvr/fx/case_medium6 vdvr/fx/case_medium7 vdvr/fx/case_medium8 }
+$limit vdvr/fx/case_medium 6
+$pitchset vdvr/fx/case_medium 0.92 1.08
+vdvr/fx/case_shell0 "sounds/fx/case_shell_0.ogg"
+vdvr/fx/case_shell1 "sounds/fx/case_shell_1.ogg"
+vdvr/fx/case_shell2 "sounds/fx/case_shell_2.ogg"
+vdvr/fx/case_shell3 "sounds/fx/case_shell_3.ogg"
+vdvr/fx/case_shell4 "sounds/fx/case_shell_4.ogg"
+vdvr/fx/case_shell5 "sounds/fx/case_shell_5.ogg"
+vdvr/fx/case_shell6 "sounds/fx/case_shell_6.ogg"
+vdvr/fx/case_shell7 "sounds/fx/case_shell_7.ogg"
+vdvr/fx/case_shell8 "sounds/fx/case_shell_8.ogg"
+$random vdvr/fx/case_shell { vdvr/fx/case_shell0 vdvr/fx/case_shell1 vdvr/fx/case_shell2 vdvr/fx/case_shell3 vdvr/fx/case_shell4 vdvr/fx/case_shell5 vdvr/fx/case_shell6 vdvr/fx/case_shell7 vdvr/fx/case_shell8 }
+$limit vdvr/fx/case_shell 6
+$pitchset vdvr/fx/case_shell 0.92 1.08
+vdvr/shotgun/x/rack "sounds/fx/shotgun_rack_0.ogg"
+vdvr/shotgun/x/close "sounds/fx/shotgun_close_0.ogg"
