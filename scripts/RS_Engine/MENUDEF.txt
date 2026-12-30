@@ -470,7 +470,7 @@ OptionValue "VDVR_MBallistics"
 OptionMenu "VDVR_Menu"
 {
 	Class "VDVR_TipMenu"
-	Title "VANILLA DOOM VR  0.99.5"
+	Title "VANILLA DOOM VR  0.99.6"
 	VDVR_PartsNow "Parts On This Gun", "VDVR_Parts"
 	Submenu "I.N. World Ammo(tm!!)", "VDVR_AmmoPage"
 	StaticText " "
