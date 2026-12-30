@@ -152,8 +152,8 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>QuestZDoom 17.3, RSQ Avatar inside</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3">4K</a></td></tr>
-<tr><td><b>RS Engine, no avatar inside</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_4K.pk3">4K</a></td></tr>
+<tr><td><b>QuestZDoom 17.3, weapon wheel inside</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3">4K</a></td></tr>
+<tr><td><b>RS Engine</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_4K.pk3">4K</a></td></tr>
 </table>
 
 <details>
@@ -161,9 +161,10 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 <br>
 
 - **Your own Doom 2.** Load the pack with your `doom2.wad` or `doom.wad`.
-- **[QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) or RS Engine.** Each has its own files. RS Engine is PresidentKoopa’s own VR engine, which is not public. It brings a body and a weapon wheel itself, so none are in those packs.
+- **[QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) or RS Engine.** Each has its own files. RS Engine is PresidentKoopa’s own VR engine, which is not public. It brings a body and a weapon wheel itself.
 - **Take the 1K pack** on a headset by itself or a smaller graphics card, the 4K one on a strong PC.
-- **With the QuestZDoom pack, do not load these beside it,** they are inside already: [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) (your body), RSQ Wheel (the weapon wheel), RSQ Melee and RSQ ShieldSaw.
+- **A body, on QuestZDoom:** load this set, then [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after it. RSQ Melee, RSQ ShieldSaw and RSQ Distance Grab come inside RSQ Avatar. Without it you see the hands.
+- **Do not load RSQ Wheel** beside the QuestZDoom pack: the wheel is in it already.
 - Every setting of the guns is under **Options > Vanilla Doom VR in Sections**.
 - [What each version changed](HISTORY.md).
 
@@ -183,11 +184,7 @@ And in this set:
 - **Effects:** pictures and sounds from PresidentKoopa’s RS_CombatFX and RS_Ballistics libraries. Every sound is a recording.
 - **The hands:** RSQ Avatar’s. They are id Software’s Doom Slayer in Praetor armor, out of a Source player model whose folder names its porter as pechenko_121.
 - **The ammo figures** are drawn after the JFO font (JDUI by Zedas, edit by Blackmore1014), Ermac’s holo digits, and Roboto Condensed (Google, Apache 2.0).
-- **Doomguy’s body** is a Source player model by lillwasa. Doomguy is id Software’s.
 - **RSQ Wheel:** by PresidentKoopa. Its plates and digits are drawn from Ermac’s Force Unleashed holo art. Its letters are JFO’s (Zedas, Blackmore1014) and those of ijon’s Dakka, whose credits name Blue Shadow and Jimmy. The fist’s card is from LegenDoom by Yholl and its contributors, the lightsaber’s by danger_doughnut52.
-- **RSQ Melee:** by PresidentKoopa. Hand and gloves by Ermac (iAmErmac), blows after Brutal Doom by Sergeant Mark IV, sounds by way of DerrickDavison’s Punch Out Doom and from Streets of Rage 2 (Sega), hit sparks ripped by shezzor, impact bursts by kiddolink.
-- **RSQ ShieldSaw:** by PresidentKoopa, begun from Ermac’s in Rusted Legacy (MIT). The shield saw is id Software’s, from Doom: The Dark Ages.
-- **The belt and holsters** of RSQ Avatar: the idea, the cigarette and the lighter are Ermac’s. Some sounds from Pixabay (freesound_community, Dragon_Studio). The kick is Brutal Doom’s.
 - **The engine** and its two-hand scripts: QuestZDoom, by Emawind and Team Beef. The full credits of each are inside the pack.
 - **Forge²,** which sculpts and paints them: MIT.
 - Directed by PresidentKoopa. Modelled and coded by Claude.
