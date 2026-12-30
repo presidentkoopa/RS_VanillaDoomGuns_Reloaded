@@ -6,7 +6,7 @@
 
 <p align="center">All ten weapons of Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><b>Download 0.99.7:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_4K.pk3"><b>4K</b></a> &middot; RS Engine <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_RS_Engine_4K.pk3"><b>4K</b></a>. The same guns in all four. Take one.</p>
+<p align="center"><b>Download 0.99.8:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_4K.pk3"><b>4K</b></a> &middot; RS Engine <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_RS_Engine_4K.pk3"><b>4K</b></a>. The same guns in all four. Take one.</p>
 
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#attach"><b>Attachments</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
@@ -152,8 +152,8 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>QuestZDoom 17.3</b></td><td>Version 0.99.7: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_4K.pk3">4K</a></td></tr>
-<tr><td><b>RS Engine</b></td><td>Version 0.99.7: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.7/Vanilla_Doom_VR_0.99.7_RS_Engine_4K.pk3">4K</a></td></tr>
+<tr><td><b>QuestZDoom 17.3</b></td><td>Version 0.99.8: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_4K.pk3">4K</a></td></tr>
+<tr><td><b>RS Engine</b></td><td>Version 0.99.8: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.8/Vanilla_Doom_VR_0.99.8_RS_Engine_4K.pk3">4K</a></td></tr>
 </table>
 
 <details>
