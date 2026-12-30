@@ -6,7 +6,7 @@
 
 <p align="center">All ten weapons of Doom 2. Every one of them changes its parts.</p>
 
-<p align="center"><b>Download 0.99.4:</b> <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3"><b>4K</b></a>. The same guns, with 1K or 4K pictures. Take one of them.</p>
+<p align="center"><b>Download 0.99.4:</b> QuestZDoom <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3"><b>4K</b></a> &middot; RS Engine <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_1K.pk3"><b>1K</b></a> or <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_4K.pk3"><b>4K</b></a>. The same guns in all four. Take one.</p>
 
 <p align="center"><a href="#ingame"><b>In the game</b></a> &middot; <a href="#parts"><b>Parts</b></a> &middot; <a href="#attach"><b>Attachments</b></a> &middot; <a href="#closeups"><b>Close-ups</b></a> &middot; <a href="#how"><b>How to use them</b></a> &middot; <a href="#works"><b>What works</b></a></p>
 
@@ -152,17 +152,18 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 <p align="center"><img src="docs/page/h_works.png" alt="What works" height="62"></p>
 
 <table align="center">
-<tr><td><b>All ten weapons, 1K pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3">Version 0.99.4, 1K</a></td></tr>
-<tr><td><b>All ten weapons, 4K pictures</b></td><td><a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3">Version 0.99.4, 4K</a></td></tr>
+<tr><td><b>QuestZDoom 17.3, RSQ Avatar inside</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_4K.pk3">4K</a></td></tr>
+<tr><td><b>RS Engine, no avatar inside</b></td><td>Version 0.99.4: <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_1K.pk3">1K</a>, <a href="https://github.com/presidentkoopa/RS_VanillaDoomGuns/releases/download/0.99.4/Vanilla_Doom_VR_0.99.4_RS_Engine_4K.pk3">4K</a></td></tr>
 </table>
 
 <details>
 <summary><b>What it needs</b></summary>
 <br>
 
-- **[QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) and your own Doom 2.** That is all. Load the pack with your `doom2.wad` or `doom.wad`.
+- **Your own Doom 2.** Load the pack with your `doom2.wad` or `doom.wad`.
+- **[QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) or RS Engine.** Each has its own files. RS Engine is PresidentKoopa’s own VR engine, which is not public. It brings a body and a weapon wheel itself, so none are in those packs.
 - **Take the 1K pack** on a headset by itself or a smaller graphics card, the 4K one on a strong PC.
-- **Do not load these beside it,** they are inside already: [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) (your body), RSQ Wheel (the weapon wheel), RSQ Melee and RSQ ShieldSaw.
+- **With the QuestZDoom pack, do not load these beside it,** they are inside already: [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) (your body), RSQ Wheel (the weapon wheel), RSQ Melee and RSQ ShieldSaw.
 - Every setting of the guns is under **Options > Vanilla Doom VR in Sections**.
 - [What each version changed](HISTORY.md).
 
