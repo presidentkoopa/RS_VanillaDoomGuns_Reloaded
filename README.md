@@ -164,7 +164,7 @@ Also: a holographic sight, an open red dot, a small dot for the pistols, a laser
 - **[QuestZDoom 17.3](https://github.com/emawind84/QuestZDoom) or RS Engine.** Each has its own files. RS Engine is PresidentKoopa’s own VR engine, which is not public. It brings a body and a weapon wheel itself.
 - **Take the 1K pack** on a headset by itself or a smaller graphics card, the 4K one on a strong PC.
 - **A body, on QuestZDoom:** load this set, then [RSQ Avatar](https://github.com/presidentkoopa/RSQ_UBQSeries/tree/main/Avatar) after it. RSQ Melee, RSQ ShieldSaw and RSQ Distance Grab come inside RSQ Avatar. Without it you see the hands.
-- **A weapon wheel, on QuestZDoom:** load [RSQ Wheel](https://github.com/presidentkoopa/RSQ_UBQSeries/releases/download/wheel-0.92/RSQ_Wheel.pk3) after this set. RS Engine has its own.
+- **A weapon wheel, on QuestZDoom:** load [RS Wheel](https://github.com/presidentkoopa/RSQ_UBQSeries/releases/download/wheel-0.92/RS_Wheel.pk3) after this set. RS Engine has its own.
 - Every setting of the guns is under **Options > Vanilla Doom VR in Sections**.
 - [What each version changed](HISTORY.md).
 
