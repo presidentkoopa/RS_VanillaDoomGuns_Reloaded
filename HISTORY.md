@@ -10,7 +10,7 @@ The first release with the new guns. It replaces 0.99.3.
 - **Attachments:** three sights, two suppressors, a laser box, a foregrip, a lantern, bone dice.
 - **Two guns at once:** one in each hand, any of them.
 - **Two sizes:** 1K and 4K pictures.
-- **No avatar inside any more.** RSQ Avatar is loaded after the set and knows its guns. The weapon wheel is in the QuestZDoom pack.
+- **No avatar inside any more.** RSQ Avatar is loaded after the set and knows its guns. The weapon wheel is a download of its own, RSQ Wheel.
 
 ## The test builds before it (2026-12-23)
 
