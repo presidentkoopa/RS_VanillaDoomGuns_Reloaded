@@ -113,6 +113,7 @@ class VDVR_FreeHand : Weapon
 		if (spreadAt > 0 && level.maptime + 1 - spreadAt >= 0 && level.maptime + 1 - spreadAt <= 1 && looks == 0) return 5;
 		if (Clenched() && (looks == 0 || looks >= PALM)) return 4;
 		int k = gun ? Kind(gun.Held()) : -1;
+		if (looks == 2 && gun && gun.InHandful() > 0 && FindState("More")) return POSES + gun.InHandful() - 1;      // several rounds, or a whole cylinder (gun.zs, InHandful)
 		if (looks == 2 && k >= 0) return CARRY + k;
 		if (looks == NEARBY && k >= 0) return NEAR + k * 8 + clamp(step, 0, 7);
 		// at rest it is never quite still: every few seconds the fingers settle another way
@@ -127,6 +128,7 @@ class VDVR_FreeHand : Weapon
 	// two states a pose (going there, and there), in runs: every pose in 7 tics, every pose in 3, the rests in 26
 	State To(int suit, int pose, int tics)
 	{
+		if (pose >= POSES) return FindState("More") + (suit * 4 + pose - POSES) * 2;
 		int n = suit * (POSES * 2 + RESTS) + (tics > 7 ? POSES * 2 : tics < 7 ? POSES : 0) + pose;
 		return FindState("Poses") + n * 2;
 	}
